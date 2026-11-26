@@ -1,18 +1,22 @@
+"use client";
+
 import { SectionHeading } from "@/components/ui/section-heading";
-import { events } from "@/data/site-content";
+import { useLocale } from "@/hooks/use-locale";
 
 export function Events() {
+  const { t } = useLocale();
+
   return (
     <section id="events" className="bg-white py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          eyebrow="Events"
-          title="Opportunities to meet, exchange, and grow"
-          description="Our program is designed for meaningful encounters—business introductions, cultural exchanges, and conversations that lead to real partnerships."
+          eyebrow={t.events.eyebrow}
+          title={t.events.title}
+          description={t.events.description}
         />
 
         <div className="mt-14 grid gap-6 lg:grid-cols-3">
-          {events.map((event) => (
+          {t.events.items.map((event) => (
             <article key={event.title} className="overflow-hidden rounded-[2rem] border border-slate-200 bg-[#faf7f2] shadow-sm">
               <div className="bg-[#152640] px-5 py-4 text-sm font-medium text-[#f0dcb7]">{event.date}</div>
               <div className="p-6">

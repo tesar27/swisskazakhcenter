@@ -1,33 +1,37 @@
+"use client";
+
 import Link from "next/link";
 
-import { contactDetails } from "@/data/site-content";
+import { useLocale } from "@/hooks/use-locale";
 
 export function Footer() {
+  const { t } = useLocale();
+
   return (
     <footer id="contact" className="border-t border-slate-200 bg-[#f4efe8]">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.4fr_0.8fr_0.8fr] lg:px-8">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#7a5c31]">
-            Swiss Kazakh Cultural Center
+            {t.footer.companyName}
           </p>
           <h3 className="mt-4 text-2xl font-semibold text-[#101828]">
-            Building trust between Switzerland and Kazakhstan.
+            {t.footer.title}
           </h3>
           <p className="mt-4 max-w-md text-sm leading-6 text-slate-600">
-            We help professionals, families, and businesses meet in a welcoming environment where culture, dialogue, and commerce grow together.
+            {t.footer.description}
           </p>
         </div>
 
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-slate-500">
-            Contact
+            {t.footer.contact}
           </p>
           <ul className="mt-4 space-y-3 text-sm text-slate-700">
-            <li>{contactDetails.address}</li>
-            <li>{contactDetails.phone}</li>
+            <li>{t.footer.address}</li>
+            <li>{t.footer.phone}</li>
             <li>
-              <Link href={`mailto:${contactDetails.email}`} className="hover:text-[#152640]">
-                {contactDetails.email}
+              <Link href={`mailto:${t.footer.email}`} className="hover:text-[#152640]">
+                {t.footer.email}
               </Link>
             </li>
           </ul>
@@ -35,24 +39,16 @@ export function Footer() {
 
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-slate-500">
-            Explore
+            {t.footer.explore}
           </p>
           <ul className="mt-4 space-y-3 text-sm text-slate-700">
-            <li>
-              <Link href="#about" className="hover:text-[#152640]">
-                About
-              </Link>
-            </li>
-            <li>
-              <Link href="#membership" className="hover:text-[#152640]">
-                Membership
-              </Link>
-            </li>
-            <li>
-              <Link href="#events" className="hover:text-[#152640]">
-                Events
-              </Link>
-            </li>
+            {t.footer.nav.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className="hover:text-[#152640]">
+                  {item.label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
       </div>

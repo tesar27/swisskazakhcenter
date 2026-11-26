@@ -1,13 +1,11 @@
-import { SectionHeading } from "@/components/ui/section-heading";
+"use client";
 
-const networkHighlights = [
-  "Business introductions for Swiss professionals and Kazakh partners",
-  "Private and public sector collaboration opportunities",
-  "Advice for market entry, trust-building, and relationship development",
-  "Cultural programming that strengthens community engagement and visibility",
-];
+import { SectionHeading } from "@/components/ui/section-heading";
+import { useLocale } from "@/hooks/use-locale";
 
 export function Network() {
+  const { t } = useLocale();
+
   return (
     <section id="network" className="bg-[#f8f5f0] py-20">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:px-8">
@@ -22,13 +20,13 @@ export function Network() {
 
         <div>
           <SectionHeading
-            eyebrow="Why join us"
-            title="More than a network — a strategic cultural and business platform"
-            description="Our members connect through dialogue, trust, and shared ambition. We help create relationships that can grow into meaningful projects, partnerships, and collaborations."
+            eyebrow={t.network.eyebrow}
+            title={t.network.title}
+            description={t.network.description}
           />
 
           <ul className="mt-8 space-y-4">
-            {networkHighlights.map((item) => (
+            {t.network.highlights.map((item) => (
               <li key={item} className="flex items-start gap-3 rounded-2xl border border-slate-200 bg-white p-4 text-slate-700 shadow-sm">
                 <span className="mt-1.5 inline-block h-2.5 w-2.5 rounded-full bg-[#d2b78d]" />
                 <span className="text-base leading-7">{item}</span>

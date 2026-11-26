@@ -1,0 +1,644 @@
+export type Locale = "en" | "kk" | "de" | "ru";
+
+export const localeLabels: Record<Locale, string> = {
+  en: "English",
+  kk: "Kazakh",
+  de: "German",
+  ru: "Russian",
+};
+
+export const localeFlags: Record<Locale, string> = {
+  en: "🇬🇧",
+  kk: "🇰🇿",
+  de: "🇩🇪",
+  ru: "🇷🇺",
+};
+
+export const localeOrder: Locale[] = ["en", "kk", "de", "ru"];
+
+export const translations = {
+  en: {
+    nav: {
+      about: "About",
+      membership: "Membership",
+      events: "Events",
+      network: "Network",
+      contact: "Contact",
+    },
+    cta: "Become a member",
+    hero: {
+      badge: "Based in Schaffhausen, Switzerland",
+      title: "Building lasting cultural and business relationships.",
+      description:
+        "The Swiss Kazakh Cultural Center brings together Swiss and Kazakh entrepreneurs, professionals, families, and institutions to create trust, opportunity, and long-term collaboration.",
+      primary: "Become a member",
+      secondary: "Learn more",
+      cardLabel: "Community",
+      cardMembers: "Members 2027",
+      mission: "Mission",
+      missionText:
+        "To connect Swiss and Kazakh people through culture, business, and trusted relationships that create real long-term value.",
+    },
+    about: {
+      eyebrow: "About the Center",
+      title: "A trusted bridge between Swiss and Kazakh communities",
+      description:
+        "The Swiss Kazakh Cultural Center is rooted in Schaffhausen and designed to bring people together around shared values, business opportunities, and cultural exchange.",
+      pillars: [
+        {
+          title: "Business matchmaking",
+          description:
+            "We connect founders, executives, and professionals who want to build real commercial opportunities across Switzerland and Kazakhstan.",
+        },
+        {
+          title: "Cultural connection",
+          description:
+            "Our institute creates a trusted platform for cultural exchange, diaspora engagement, and meaningful local relationships.",
+        },
+        {
+          title: "Community leadership",
+          description:
+            "From networking breakfasts to partner events, we help members create visibility, partnerships, and long-term trust.",
+        },
+        {
+          title: "Strategic visibility",
+          description:
+            "Members gain access to curated introductions, thought leadership moments, and opportunities that support growth in both markets.",
+        },
+      ],
+    },
+    membership: {
+      eyebrow: "Membership",
+      title: "Join a premium community of professionals and partners",
+      description:
+        "Whether you are building a business relationship, expanding your network, or supporting cultural exchange, your membership helps shape the next chapter of Swiss-Kazakh collaboration.",
+      plans: [
+        {
+          name: "Supporter",
+          price: "CHF 180",
+          description: "For individuals beginning to connect with the Swiss-Kazakh community.",
+          features: ["Event invitations", "Community newsletter", "Member directory access"],
+          cta: "Join as Supporter",
+          featured: false,
+        },
+        {
+          name: "Business Member",
+          price: "CHF 390",
+          description: "Designed for professionals and entrepreneurs building cross-border opportunities.",
+          features: ["Priority event access", "Business networking", "Member introductions"],
+          cta: "Become a Member",
+          featured: true,
+        },
+        {
+          name: "Corporate Partner",
+          price: "CHF 1,250",
+          description: "For organizations seeking sustained visibility and strategic partnership in Switzerland.",
+          features: ["Brand visibility", "Executive networking", "Sponsorship opportunities"],
+          cta: "Partner with Us",
+          featured: false,
+        },
+      ],
+    },
+    network: {
+      eyebrow: "Why join us",
+      title: "More than a network — a strategic cultural and business platform",
+      description:
+        "Our members connect through dialogue, trust, and shared ambition. We help create relationships that can grow into meaningful projects, partnerships, and collaborations.",
+      highlights: [
+        "Business introductions for Swiss professionals and Kazakh partners",
+        "Private and public sector collaboration opportunities",
+        "Advice for market entry, trust-building, and relationship development",
+        "Cultural programming that strengthens community engagement and visibility",
+      ],
+    },
+    events: {
+      eyebrow: "Events",
+      title: "Opportunities to meet, exchange, and grow",
+      description:
+        "Our program is designed for meaningful encounters—business introductions, cultural exchanges, and conversations that lead to real partnerships.",
+      items: [
+        {
+          date: "12 Feb 2027",
+          title: "Kazakh Business Forum",
+          location: "Schaffhausen",
+          description:
+            "A strategic forum for Swiss and Kazakh companies exploring trade, investment, and partnership opportunities.",
+        },
+        {
+          date: "08 Mar 2027",
+          title: "Cultural Evening: Voices of Kazakhstan",
+          location: "Zurich",
+          description:
+            "An evening of music, conversations, and cultural exchange designed to bring communities closer together.",
+        },
+        {
+          date: "18 Apr 2027",
+          title: "Member Networking Dinner",
+          location: "Basel",
+          description:
+            "A curated business dinner connecting founders, advisors, and decision-makers with shared interests.",
+        },
+      ],
+    },
+    newsletter: {
+      eyebrow: "Stay connected",
+      title: "Follow the Swiss-Kazakh community and discover new opportunities.",
+      description:
+        "Receive updates on events, member stories, and cultural initiatives designed to strengthen the Swiss-Kazakh relationship.",
+      placeholder: "Enter your business email",
+      button: "Sign up",
+      primaryCta: "Become a member",
+      secondaryCta: "Contact us",
+    },
+    footer: {
+      title: "Building trust between Switzerland and Kazakhstan.",
+      description:
+        "We help professionals, families, and businesses meet in a welcoming environment where culture, dialogue, and commerce grow together.",
+      contact: "Contact",
+      explore: "Explore",
+      companyName: "Swiss Kazakh Cultural Center",
+      address: "Schaffhausen, Switzerland",
+      email: "hello@swisskazakhcenter.ch",
+      phone: "+41 52 000 00 00",
+      nav: [
+        { label: "About", href: "#about" },
+        { label: "Membership", href: "#membership" },
+        { label: "Events", href: "#events" },
+      ],
+    },
+    stats: [
+      { value: "Schaffhausen", label: "Base in Switzerland" },
+      { value: "Cultural", label: "Business exchange" },
+      { value: "Members", label: "Swiss & Kazakh network" },
+      { value: "Events", label: "Curated community gatherings" },
+    ],
+  },
+  kk: {
+    nav: {
+      about: "Ақпарат",
+      membership: "Мүшелік",
+      events: "Іс-шаралар",
+      network: "Желі",
+      contact: "Байланыс",
+    },
+    cta: "Мүшелікке қосылыңыз",
+    hero: {
+      badge: "Шаффхаузенде, Швейцарияда",
+      title: "Ұзақ мерзімді мәдени және бизнес қарым-қатынастарын қалыптастыру.",
+      description:
+        "Швейцария-Қазақстан мәдени орталығы швейцариялық және қазақстандық кәсіпкерлерді, кәсіби мамандарды, отбасыларды және институттарды бір-бірімен біріктіреді, сенімділік, мүмкіндіктер және ұзақ мерзімді ынтымақтастық құруға көмектеседі.",
+      primary: "Мүшелікке қосылыңыз",
+      secondary: "Көбірек білу",
+      cardLabel: "Қауымдастық",
+      cardMembers: "Мүшелер 2027",
+      mission: "Миссия",
+      missionText:
+        "Швейцариялық және қазақстандық адамдарды мәдениет, бизнес және сенімді қарым-қатынастар арқылы біріктіру, бұл ұзақ мерзімді құндылық жасайды.",
+    },
+    about: {
+      eyebrow: "Орталық туралы",
+      title: "Швейцария мен Қазақстан қауымдастықтарының сенімді көпірі",
+      description:
+        "Швейцария-Қазақстан мәдени орталығы Шаффхаузенде орналасқан және адамдарды ортақ құндылықтар, бизнес мүмкіндіктері және мәдени алмасу арқылы біріктіруге арналған.",
+      pillars: [
+        {
+          title: "Бизнес матчингі",
+          description:
+            "Біз Швейцария мен Қазақстан бойынша нақты коммерциялық мүмкіндіктерді құруға ұмтылатын кәсіпкерлерді, менеджерлерді және мамандарды біріктіреміз.",
+        },
+        {
+          title: "Мәдени байланыс",
+          description:
+            "Біздің институтымыз мәдени алмасу, диаспорамен байланыс және мағыналы жергілікті қарым-қатынастар үшін сенімді платформаны жасайды.",
+        },
+        {
+          title: "Қауымдастық көшбасшылығы",
+          description:
+            "Желі breakfasts-тан бастап серіктестік іс-шараларына дейін біз мүшелерге көрінімділік, серіктестік және ұзақ мерзімді сенім қалыптастыруға көмектесеміз.",
+        },
+        {
+          title: "Стратегиялық көріну",
+          description:
+            "Мүшелеріміздер таңдалған таныстыруларға, идеялық көшбасшылық мүмкіндіктеріне және екі рынокта өсуге көмектесетін мүмкіндіктерге қол жеткізеді.",
+        },
+      ],
+    },
+    membership: {
+      eyebrow: "Мүшелік",
+      title: "Кәсіпкерлер мен әріптестердің премиум қауымдастығына қосылыңыз",
+      description:
+        "Бизнес қарым-қатынастарын құрып жатсаңыз, желіңізді кеңейтсеңіз немесе мәдени алмасуға қолдау көрсетсеңіз, сіздің мүшелігіңіз Швейцария-Қазақстан ынтымақтастығының жаңа кезеңін қалыптастыруға көмектеседі.",
+      plans: [
+        {
+          name: "Қолдаушы",
+          price: "CHF 180",
+          description: "Швейцария-Қазақстан қауымдастығымен байланыс орнатуды бастаған адамдарға арналған.",
+          features: ["Іс-шараларға шақыру", "Қауымдастық жаңалықтары", "Мүшелер каталогына қол жеткізу"],
+          cta: "Қолдаушы ретінде қосылыңыз",
+          featured: false,
+        },
+        {
+          name: "Бизнес мүшесі",
+          price: "CHF 390",
+          description: "Шекараларды өтетін мүмкіндіктерді құрып жатқан кәсіпкерлерге арналған.",
+          features: ["Басым іс-шаралар", "Бизнес желісі", "Мүшелермен таныстыру"],
+          cta: "Мүшелікке қосылыңыз",
+          featured: true,
+        },
+        {
+          name: "Корпоративті серіктес",
+          price: "CHF 1,250",
+          description: "Швейцарияда тұрақты көріну мен стратегиялық ынтымақтастық іздейтін ұйымдар үшін.",
+          features: ["Бренд көрінісі", "Жетекші networking", "Спонсорлық мүмкіндіктер"],
+          cta: "Бізбен серіктестік",
+          featured: false,
+        },
+      ],
+    },
+    network: {
+      eyebrow: "Неліктен бізге қосылу керек",
+      title: "Желі ғана емес — стратегиялық мәдени және бизнес платформасы",
+      description:
+        "Біздің мүшелеріміз диалог, сенім және ортақ мақсат арқылы қосылады. Біз ұзақ мерзімді жобалар, серіктестіктер және ынтымақтастыққа айналатын байланыстарды қалыптастыруға көмектесеміз.",
+      highlights: [
+        "Швейцариялық кәсіпкерлер мен қазақстандық әріптестер үшін бизнес таныстырулары",
+        "Жеке және мемлекеттік сектор арасындағы ынтымақтастық мүмкіндіктері",
+        "Нарыққа кіру, сенім орнату және қарым-қатынас дамыту бойынша кеңестер",
+        "Қауымдастық қатысуын және көрінімділігін күшейтетін мәдени бағдарламалар",
+      ],
+    },
+    events: {
+      eyebrow: "Іс-шаралар",
+      title: "Кездесу, алмасу және өсу мүмкіндіктері",
+      description:
+        "Біздің бағдарламамыз мағыналы кездесулерге, бизнес таныстыруларға, мәдени алмасуларға және нақты серіктестікке әкелетін әңгімелерге бағытталған.",
+      items: [
+        {
+          date: "12 Feb 2027",
+          title: "Қазақстан бизнес форумы",
+          location: "Шаффхаузен",
+          description:
+            "Швейцариялық және қазақстандық компаниялар үшін сауда, инвестиция және ынтымақтастық мүмкіндіктерін зерттейтін стратегиялық форум.",
+        },
+        {
+          date: "08 Mar 2027",
+          title: "Мәдени кеш: Қазақстан дауыстары",
+          location: "Цюрих",
+          description:
+            "Әлемдерді жақындастыратын музыка, әңгімелер және мәдени алмасу кештері.",
+        },
+        {
+          date: "18 Apr 2027",
+          title: "Мүшелер networking кеші",
+          location: "Базель",
+          description:
+            "Ортақ қызығушылықтары бар жаңашылдарды, кеңесшілерді және шешім қабылдаушыларды біріктіретін таңдалған бизнес кеші.",
+        },
+      ],
+    },
+    newsletter: {
+      eyebrow: "Байланыста болыңыз",
+      title: "Швейцария-Қазақстан қауымдастығын бақылай отырып, жаңа мүмкіндіктерді ашыңыз.",
+      description:
+        "Іс-шаралар, мүшелердің оқиғалары және Швейцария-Қазақстан қарым-қатынастарын нығайтуға бағытталған мәдени бастамалар туралы жаңартуларды алыңыз.",
+      placeholder: "Бизнес электрондық поштасын енгізіңіз",
+      button: "Жазылу",
+      primaryCta: "Мүшелікке қосылыңыз",
+      secondaryCta: "Бізбен хабарласыңыз",
+    },
+    footer: {
+      title: "Швейцария мен Қазақстан арасындағы сенімділікті қалыптастыру.",
+      description:
+        "Біз кәсіби мамандарға, отбасыларға және бизнеске мәдениет, пікірталас және коммерция бірге өсетін ыңғайлы ортада кездесуге көмектесеміз.",
+      contact: "Байланыс",
+      explore: "Шолу",
+      companyName: "Швейцария-Қазақстан мәдени орталығы",
+      address: "Шаффхаузен, Швейцария",
+      email: "hello@swisskazakhcenter.ch",
+      phone: "+41 52 000 00 00",
+      nav: [
+        { label: "Ақпарат", href: "#about" },
+        { label: "Мүшелік", href: "#membership" },
+        { label: "Іс-шаралар", href: "#events" },
+      ],
+    },
+    stats: [
+      { value: "Шаффхаузен", label: "Швейцариядағы базасы" },
+      { value: "Мәдени", label: "Бизнес алмасуы" },
+      { value: "Мүшелер", label: "Швейцария & Қазақстан желісі" },
+      { value: "Іс-шаралар", label: "Сақталған қауымдастық кездесулері" },
+    ],
+  },
+  de: {
+    nav: {
+      about: "Über uns",
+      membership: "Mitgliedschaft",
+      events: "Veranstaltungen",
+      network: "Netzwerk",
+      contact: "Kontakt",
+    },
+    cta: "Mitglied werden",
+    hero: {
+      badge: "Basierend in Schaffhausen, Schweiz",
+      title: "Aufbau dauerhafter kultureller und geschäftlicher Beziehungen.",
+      description:
+        "Das Schweizerisch-Kasachische Kulturzentrum bringt Schweizer und kasachische Unternehmer, Fachleute, Familien und Institutionen zusammen, um Vertrauen, Chancen und langfristige Zusammenarbeit zu fördern.",
+      primary: "Mitglied werden",
+      secondary: "Mehr erfahren",
+      cardLabel: "Community",
+      cardMembers: "Mitglieder 2027",
+      mission: "Mission",
+      missionText:
+        "Menschen aus der Schweiz und Kasachstan durch Kultur, Geschäft und vertrauensvolle Beziehungen verbinden, damit echte langfristige Werte entstehen.",
+    },
+    about: {
+      eyebrow: "Über das Zentrum",
+      title: "Eine vertrauensvolle Brücke zwischen Schweizer und kasachischer Gemeinschaft",
+      description:
+        "Das Schweizerisch-Kasachische Kulturzentrum hat seinen Sitz in Schaffhausen und verbindet Menschen durch gemeinsame Werte, Geschäftsmöglichkeiten und kulturellen Austausch.",
+      pillars: [
+        {
+          title: "Business Matchmaking",
+          description:
+            "Wir verbinden Gründer, Führungskräfte und Fachleute, die echte geschäftliche Chancen zwischen der Schweiz und Kasachstan aufbauen möchten.",
+        },
+        {
+          title: "Kulturelle Verbindung",
+          description:
+            "Unser Institut schafft eine vertrauensvolle Plattform für kulturellen Austausch, Diaspora-Beteiligung und sinnvolle lokale Beziehungen.",
+        },
+        {
+          title: "Gemeinschaftsführung",
+          description:
+            "Von Networking-Frühstücks bis hin zu Partnerveranstaltungen unterstützen wir Mitglieder dabei, Sichtbarkeit, Partnerschaften und langfristiges Vertrauen aufzubauen.",
+        },
+        {
+          title: "Strategische Sichtbarkeit",
+          description:
+            "Mitglieder erhalten Zugang zu kuratierten Einführungen, Thought-Leadership-Momenten und Chancen, die Wachstum in beiden Märkten fördern.",
+        },
+      ],
+    },
+    membership: {
+      eyebrow: "Mitgliedschaft",
+      title: "Werde Teil einer Premium-Community aus Fachleuten und Partnern",
+      description:
+        "Egal, ob Sie Geschäftsbeziehungen aufbauen, Ihr Netzwerk erweitern oder den kulturellen Austausch fördern möchten – Ihre Mitgliedschaft hilft, die nächste Phase der Schweizerisch-Kasachischen Zusammenarbeit zu gestalten.",
+      plans: [
+        {
+          name: "Unterstützer",
+          price: "CHF 180",
+          description: "Für Einzelpersonen, die mit der Schweizerisch-Kasachischen Gemeinschaft beginnen möchten.",
+          features: ["Veranstaltungseinladungen", "Community-Newsletter", "Zugang zum Mitgliederverzeichnis"],
+          cta: "Als Unterstützer beitreten",
+          featured: false,
+        },
+        {
+          name: "Business Member",
+          price: "CHF 390",
+          description: "Für Fachleute und Unternehmer, die grenzüberschreitende Chancen aufbauen.",
+          features: ["Priorisierter Veranstaltungszugang", "Business Networking", "Mitglieder-Einführungen"],
+          cta: "Mitglied werden",
+          featured: true,
+        },
+        {
+          name: "Unternehmenspartner",
+          price: "CHF 1,250",
+          description: "Für Organisationen, die nachhaltige Sichtbarkeit und strategische Partnerschaften in der Schweiz suchen.",
+          features: ["Markenpräsenz", "Executive Networking", "Sponsoringsmöglichkeiten"],
+          cta: "Partner werden",
+          featured: false,
+        },
+      ],
+    },
+    network: {
+      eyebrow: "Warum mitmachen",
+      title: "Mehr als ein Netzwerk – eine strategische kulturelle und geschäftliche Plattform",
+      description:
+        "Unsere Mitglieder treffen sich durch Dialog, Vertrauen und gemeinsame Ziele. Wir helfen dabei, Beziehungen zu schaffen, die in bedeutende Projekte, Partnerschaften und Kooperationen münden.",
+      highlights: [
+        "Business-Einführungen für Schweizer Fachleute und kasachische Partner",
+        "Möglichkeiten für Zusammenarbeit im öffentlichen und privaten Sektor",
+        "Beratung zu Markteintritt, Vertrauen und Beziehungsentwicklung",
+        "Kulturelle Programme, die das Gemeinschaftsengagement und die Sichtbarkeit stärken",
+      ],
+    },
+    events: {
+      eyebrow: "Veranstaltungen",
+      title: "Gelegenheiten zum Kennenlernen, Austausch und Wachstum",
+      description:
+        "Unser Programm ist auf bedeutungsvolle Begegnungen ausgerichtet – Geschäftsvorstellungen, kulturelle Austausche und Gespräche, die zu echten Partnerschaften führen.",
+      items: [
+        {
+          date: "12 Feb 2027",
+          title: "Kasachischer Business-Forum",
+          location: "Schaffhausen",
+          description:
+            "Ein strategischer Forum für Schweizer und kasachische Unternehmen im Bereich Handel, Investitionen und Partnerschaften.",
+        },
+        {
+          date: "08 Mar 2027",
+          title: "Kultureller Abend: Stimmen Kasachstans",
+          location: "Zürich",
+          description:
+            "Ein Abend mit Musik, Gesprächen und kulturellem Austausch, der die Gemeinschaft näher zusammenbringt.",
+        },
+        {
+          date: "18 Apr 2027",
+          title: "Mitglieder-Networking-Abend",
+          location: "Basel",
+          description:
+            "Ein kuratierter Business-Abend für Gründer, Berater und Entscheidungsträger mit gemeinsamen Interessen.",
+        },
+      ],
+    },
+    newsletter: {
+      eyebrow: "Bleiben Sie verbunden",
+      title: "Folgen Sie der Schweizerisch-Kasachischen Gemeinschaft und entdecken Sie neue Chancen.",
+      description:
+        "Erhalten Sie Updates zu Veranstaltungen, Mitgliedergeschichten und kulturellen Initiativen, die die Beziehung zwischen Schweiz und Kasachstan stärken.",
+      placeholder: "Geben Sie Ihre geschäftliche E-Mail ein",
+      button: "Anmelden",
+      primaryCta: "Mitglied werden",
+      secondaryCta: "Kontakt aufnehmen",
+    },
+    footer: {
+      title: "Vertrauen zwischen der Schweiz und Kasachstan aufbauen.",
+      description:
+        "Wir helfen Fachleuten, Familien und Unternehmen, an einem einladenden Ort aufeinanderzutreffen, an dem Kultur, Dialog und Wirtschaft gemeinsam wachsen.",
+      contact: "Kontakt",
+      explore: "Entdecken",
+      companyName: "Schweizerisch-Kasachisches Kulturzentrum",
+      address: "Schaffhausen, Schweiz",
+      email: "hello@swisskazakhcenter.ch",
+      phone: "+41 52 000 00 00",
+      nav: [
+        { label: "Über uns", href: "#about" },
+        { label: "Mitgliedschaft", href: "#membership" },
+        { label: "Veranstaltungen", href: "#events" },
+      ],
+    },
+    stats: [
+      { value: "Schaffhausen", label: "Standort in der Schweiz" },
+      { value: "Kulturell", label: "Geschäftsaustausch" },
+      { value: "Mitglieder", label: "Schweizer & kasachisches Netzwerk" },
+      { value: "Veranstaltungen", label: "Kuratierte Community-Events" },
+    ],
+  },
+  ru: {
+    nav: {
+      about: "О нас",
+      membership: "Членство",
+      events: "Мероприятия",
+      network: "Сеть",
+      contact: "Контакты",
+    },
+    cta: "Стать участником",
+    hero: {
+      badge: "Основан в Шаффхаузене, Швейцария",
+      title: "Создание долгосрочных культурных и деловых отношений.",
+      description:
+        "Швейцарско-Казахский культурный центр объединяет швейцарских и казахстанских предпринимателей, специалистов, семьи и учреждения для укрепления доверия, развития возможностей и долгосрочного сотрудничества.",
+      primary: "Стать участником",
+      secondary: "Узнать больше",
+      cardLabel: "Сообщество",
+      cardMembers: "Участники 2027",
+      mission: "Миссия",
+      missionText:
+        "Соединять людей Швейцарии и Казахстана через культуру, бизнес и доверительные отношения, создавая ценность на долгие годы.",
+    },
+    about: {
+      eyebrow: "О центре",
+      title: "Доверенный мост между швейцарским и казахстанским сообществами",
+      description:
+        "Швейцарско-Казахский культурный центр расположен в Шаффхаузене и создан для объединения людей вокруг общих ценностей, деловых возможностей и культурного обмена.",
+      pillars: [
+        {
+          title: "Деловой мэтчинг",
+          description:
+            "Мы объединяем основателей, руководителей и специалистов, которые хотят создавать реальные коммерческие возможности между Швейцарией и Казахстаном.",
+        },
+        {
+          title: "Культурная связь",
+          description:
+            "Наш институт создает доверительную платформу для культурного обмена, вовлечения диаспоры и значимых местных связей.",
+        },
+        {
+          title: "Лидерство сообщества",
+          description:
+            "От деловых завтраков до партнерских мероприятий мы помогаем участникам развивать видимость, партнерства и долгосрочное доверие.",
+        },
+        {
+          title: "Стратегическая видимость",
+          description:
+            "Участники получают доступ к отобранным знакомствам, событиям профессионального лидерства и возможностям, поддерживающим рост на обоих рынках.",
+        },
+      ],
+    },
+    membership: {
+      eyebrow: "Членство",
+      title: "Присоединяйтесь к премиальному сообществу профессионалов и партнеров",
+      description:
+        "Независимо от того, строите ли вы деловые отношения, расширяете сеть или поддерживаете культурный обмен, ваше членство помогает формировать следующий этап швейцарско-казахстанского сотрудничества.",
+      plans: [
+        {
+          name: "Поддерживающий",
+          price: "CHF 180",
+          description: "Для тех, кто только начинает входить в швейцарско-казахстанское сообщество.",
+          features: ["Приглашения на события", "Новости сообщества", "Доступ к каталогу участников"],
+          cta: "Поддержать",
+          featured: false,
+        },
+        {
+          name: "Бизнес-участник",
+          price: "CHF 390",
+          description: "Для профессионалов и предпринимателей, создающих трансграничные возможности.",
+          features: ["Приоритетный доступ к событиям", "Бизнес-сеть", "Знакомства с участниками"],
+          cta: "Стать участником",
+          featured: true,
+        },
+        {
+          name: "Корпоративный партнер",
+          price: "CHF 1,250",
+          description: "Для организаций, стремящихся к устойчивой видимости и стратегическому партнерству в Швейцарии.",
+          features: ["Видимость бренда", "Executive networking", "Возможности спонсорства"],
+          cta: "Стать партнером",
+          featured: false,
+        },
+      ],
+    },
+    network: {
+      eyebrow: "Почему стоит присоединиться",
+      title: "Больше, чем сеть — стратегическая культурная и деловая платформа",
+      description:
+        "Наши участники соединяются через диалог, доверие и общие цели. Мы помогаем создавать отношения, которые превращаются в значимые проекты, партнерства и сотрудничество.",
+      highlights: [
+        "Деловые знакомства для швейцарских специалистов и казахстанских партнеров",
+        "Возможности сотрудничества в частном и государственном секторах",
+        "Консультации по выходу на рынок, построению доверия и развитию отношений",
+        "Культурные программы, укрепляющие вовлеченность сообщества и его видимость",
+      ],
+    },
+    events: {
+      eyebrow: "Мероприятия",
+      title: "Возможности для встреч, обмена и роста",
+      description:
+        "Наша программа создана для значимых встреч — деловых знакомств, культурного обмена и разговоров, которые приводят к настоящим партнёрствам.",
+      items: [
+        {
+          date: "12 Feb 2027",
+          title: "Казахстанский бизнес-форум",
+          location: "Шаффхаузен",
+          description:
+            "Стратегический форум для швейцарских и казахстанских компаний, исследующих торговлю, инвестиции и партнерские возможности.",
+        },
+        {
+          date: "08 Mar 2027",
+          title: "Культурный вечер: Голоса Казахстана",
+          location: "Цюрих",
+          description:
+            "Вечер музыки, разговоров и культурного обмена, который сближает сообщества.",
+        },
+        {
+          date: "18 Apr 2027",
+          title: "Вечер нетворкинга участников",
+          location: "Базель",
+          description:
+            "Отобранный деловой ужин для основателей, консультантов и лиц, принимающих решения, с общими интересами.",
+        },
+      ],
+    },
+    newsletter: {
+      eyebrow: "Оставайтесь на связи",
+      title: "Следите за швейцарско-казахстанским сообществом и открывайте новые возможности.",
+      description:
+        "Получайте обновления о мероприятиях, историях участников и культурных инициативах, направленных на укрепление отношений между Швейцарией и Казахстаном.",
+      placeholder: "Введите ваш рабочий email",
+      button: "Подписаться",
+      primaryCta: "Стать участником",
+      secondaryCta: "Связаться с нами",
+    },
+    footer: {
+      title: "Укрепление доверия между Швейцарией и Казахстаном.",
+      description:
+        "Мы помогаем профессионалам, семьям и бизнесу встречаться в welcoming environment where culture, dialogue, and commerce grow together.",
+      contact: "Контакты",
+      explore: "Обзор",
+      companyName: "Швейцарско-Казахстанский культурный центр",
+      address: "Шаффхаузен, Швейцария",
+      email: "hello@swisskazakhcenter.ch",
+      phone: "+41 52 000 00 00",
+      nav: [
+        { label: "О нас", href: "#about" },
+        { label: "Членство", href: "#membership" },
+        { label: "Мероприятия", href: "#events" },
+      ],
+    },
+    stats: [
+      { value: "Шаффхаузен", label: "База в Швейцарии" },
+      { value: "Культурный", label: "Деловой обмен" },
+      { value: "Участники", label: "Швейцарская & казахстанская сеть" },
+      { value: "Мероприятия", label: "Отобранные встречи сообщества" },
+    ],
+  },
+} as const;

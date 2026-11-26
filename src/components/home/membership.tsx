@@ -1,20 +1,24 @@
+"use client";
+
 import Link from "next/link";
 
 import { SectionHeading } from "@/components/ui/section-heading";
-import { memberships } from "@/data/site-content";
+import { useLocale } from "@/hooks/use-locale";
 
 export function Membership() {
+  const { t } = useLocale();
+
   return (
     <section id="membership" className="bg-[#f3efe8] py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          eyebrow="Membership"
-          title="Join a premium community of professionals and partners"
-          description="Whether you are building a business relationship, expanding your network, or supporting cultural exchange, your membership helps shape the next chapter of Swiss-Kazakh collaboration."
+          eyebrow={t.membership.eyebrow}
+          title={t.membership.title}
+          description={t.membership.description}
         />
 
         <div className="mt-14 grid gap-6 lg:grid-cols-3">
-          {memberships.map((plan) => (
+          {t.membership.plans.map((plan) => (
             <div
               key={plan.name}
               className={`rounded-[2rem] border p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg ${

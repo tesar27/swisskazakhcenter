@@ -1,31 +1,39 @@
+"use client";
+
+import Link from "next/link";
+
+import { useLocale } from "@/hooks/use-locale";
+
 export function Newsletter() {
+  const { t } = useLocale();
+
   return (
-    <section className="bg-[#152640] py-20 text-white">
+    <section id="contact" className="bg-[#152640] py-20 text-white">
       <div className="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
         <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#d9c3a1]">
-          Stay connected
+          {t.newsletter.eyebrow}
         </p>
-        <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-5xl">
-          Follow the Swiss-Kazakh community and discover new opportunities.
+        <h2 className="mt-5 text-4xl font-semibold tracking-tight sm:text-5xl">
+          {t.newsletter.title}
         </h2>
-        <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-200">
-          Receive updates on events, member stories, and cultural initiatives designed to strengthen the Swiss-Kazakh relationship.
+        <p className="mx-auto mt-6 max-w-2xl text-lg text-slate-200">
+          {t.newsletter.description}
         </p>
 
-        <form className="mx-auto mt-8 flex max-w-xl flex-col gap-3 sm:flex-row">
-          <input
-            type="email"
-            placeholder="Enter your business email"
-            className="w-full rounded-full border border-white/20 bg-white/5 px-5 py-3 text-base text-white placeholder:text-slate-300 focus:border-[#d9c3a1] focus:outline-none"
-            aria-label="Email address"
-          />
-          <button
-            type="submit"
-            className="rounded-full bg-[#d9c3a1] px-6 py-3 text-sm font-semibold text-[#152640] transition hover:bg-[#d1b37e]"
+        <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <Link
+            href="mailto:hello@swisskazakhcenter.ch"
+            className="inline-flex items-center justify-center rounded-full bg-[#d9c3a1] px-7 py-3.5 text-sm font-semibold text-[#152640] transition hover:bg-[#d3b27f]"
           >
-            Sign up
-          </button>
-        </form>
+            {t.newsletter.primaryCta}
+          </Link>
+          <Link
+            href="mailto:hello@swisskazakhcenter.ch"
+            className="inline-flex items-center justify-center rounded-full border border-white/30 px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-white/5"
+          >
+            {t.newsletter.secondaryCta}
+          </Link>
+        </div>
       </div>
     </section>
   );

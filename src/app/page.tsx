@@ -4,6 +4,7 @@ import { Hero } from "@/components/home/hero";
 import { Membership } from "@/components/home/membership";
 import { Network } from "@/components/home/network";
 import { Newsletter } from "@/components/home/newsletter";
+import { SignupBanner } from "@/components/home/signup-banner";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 
@@ -13,6 +14,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <SignupBanner />
         <About />
         <Network />
         <Events />

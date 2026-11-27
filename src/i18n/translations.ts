@@ -166,6 +166,10 @@ export const translations = {
       primaryCta: "Become a member",
       secondaryCta: "Contact us",
     },
+    signupBanner: {
+      title: "Stay up to date",
+      emailNotice: "Opens your email app to request a subscription.",
+    },
     footer: {
       title: "Building trust between Switzerland and Kazakhstan.",
       description:
@@ -332,6 +336,10 @@ export const translations = {
       button: "Жазылу",
       primaryCta: "Мүшелікке қосылыңыз",
       secondaryCta: "Бізбен хабарласыңыз",
+    },
+    signupBanner: {
+      title: "Жаңалықтардан хабардар болыңыз",
+      emailNotice: "Жазылу сұрауын жіберу үшін пошта қолданбасы ашылады.",
     },
     footer: {
       title: "Швейцария мен Қазақстан арасындағы сенімділікті қалыптастыру.",
@@ -500,6 +508,10 @@ export const translations = {
       primaryCta: "Mitglied werden",
       secondaryCta: "Kontakt aufnehmen",
     },
+    signupBanner: {
+      title: "Bleiben Sie auf dem Laufenden",
+      emailNotice: "Öffnet Ihr E-Mail-Programm für eine Anmeldeanfrage.",
+    },
     footer: {
       title: "Vertrauen zwischen der Schweiz und Kasachstan aufbauen.",
       description:
@@ -666,6 +678,10 @@ export const translations = {
       button: "Подписаться",
       primaryCta: "Стать участником",
       secondaryCta: "Связаться с нами",
+    },
+    signupBanner: {
+      title: "Будьте в курсе новостей",
+      emailNotice: "Откроется почтовое приложение для запроса на подписку.",
     },
     footer: {
       title: "Укрепление доверия между Швейцарией и Казахстаном.",

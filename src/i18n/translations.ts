@@ -170,6 +170,10 @@ export const translations = {
       title: "Stay up to date",
       emailNotice: "Opens your email app to request a subscription.",
     },
+    sponsors: {
+      title: "Sponsors",
+      placeholder: "Sample sponsor",
+    },
     footer: {
       title: "Building trust between Switzerland and Kazakhstan.",
       description:
@@ -340,6 +344,10 @@ export const translations = {
     signupBanner: {
       title: "Жаңалықтардан хабардар болыңыз",
       emailNotice: "Жазылу сұрауын жіберу үшін пошта қолданбасы ашылады.",
+    },
+    sponsors: {
+      title: "Демеушілер",
+      placeholder: "Демеуші үлгісі",
     },
     footer: {
       title: "Швейцария мен Қазақстан арасындағы сенімділікті қалыптастыру.",
@@ -512,6 +520,10 @@ export const translations = {
       title: "Bleiben Sie auf dem Laufenden",
       emailNotice: "Öffnet Ihr E-Mail-Programm für eine Anmeldeanfrage.",
     },
+    sponsors: {
+      title: "Sponsoren",
+      placeholder: "Beispielsponsor",
+    },
     footer: {
       title: "Vertrauen zwischen der Schweiz und Kasachstan aufbauen.",
       description:
@@ -682,6 +694,10 @@ export const translations = {
     signupBanner: {
       title: "Будьте в курсе новостей",
       emailNotice: "Откроется почтовое приложение для запроса на подписку.",
+    },
+    sponsors: {
+      title: "Спонсоры",
+      placeholder: "Пример спонсора",
     },
     footer: {
       title: "Укрепление доверия между Швейцарией и Казахстаном.",

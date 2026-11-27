@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+// import Link from "next/link";
 
 import { News } from "@/components/home/news";
 import { useLocale } from "@/hooks/use-locale";
@@ -31,7 +31,13 @@ export function Hero() {
               {t.hero.title}
             </h1>
 
-            <div className="mt-9 flex flex-wrap gap-3">
+            <ul className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm font-semibold uppercase tracking-[0.16em] text-white">
+              {t.hero.focusAreas.map((area) => (
+                <li key={area}>{area}</li>
+              ))}
+            </ul>
+
+            {/* <div className="mt-9 flex flex-wrap gap-3">
               <Link
                 href="#membership"
                 className="inline-flex min-h-12 items-center justify-center gap-3 bg-[#c62838] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#a91f2d] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
@@ -45,7 +51,7 @@ export function Hero() {
               >
                 {t.hero.secondary}
               </Link>
-            </div>
+            </div> */}
           </div>
         </div>
 

@@ -18,7 +18,7 @@ export function Membership() {
           description={t.membership.description}
         />
 
-        <div className="mt-14 grid gap-6 lg:grid-cols-3">
+        <div className="mt-14 grid gap-6 md:grid-cols-2">
           {t.membership.plans.map((plan) => (
             <div
               key={plan.name}
@@ -32,14 +32,18 @@ export function Membership() {
                 <h3 className="text-2xl font-semibold">{plan.name}</h3>
                 {plan.featured ? (
                   <span className="bg-[#c62838] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-white">
-                    Popular
+                    {t.membership.popular}
                   </span>
                 ) : null}
               </div>
 
               <div className="mt-6 text-4xl font-semibold tracking-tight">
-                {plan.price}
-                <span className="ml-2 text-base font-medium opacity-75">/ year</span>
+                {plan.price ?? t.membership.customPrice}
+                {plan.price && (
+                  <span className="ml-2 text-base font-medium opacity-75">
+                    {t.membership.perYear}
+                  </span>
+                )}
               </div>
 
               <p className={`mt-5 text-sm leading-7 ${plan.featured ? "text-slate-200" : "text-slate-600"}`}>

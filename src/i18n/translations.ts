@@ -175,10 +175,7 @@ export const translations = {
     },
     cta: "Мүшелікке қосылыңыз",
     hero: {
-      badge: "Шаффхаузенде, Швейцарияда",
-      title: "Ұзақ мерзімді мәдени және бизнес қарым-қатынастарын қалыптастыру.",
-      description:
-        "Швейцария-Қазақстан мәдени орталығы швейцариялық және қазақстандық кәсіпкерлерді, кәсіби мамандарды, отбасыларды және институттарды бір-бірімен біріктіреді, сенімділік, мүмкіндіктер және ұзақ мерзімді ынтымақтастық құруға көмектеседі.",
+      title: "Швейцария-Қазақстан орталығына қош келдіңіз",
       primary: "Мүшелікке қосылыңыз",
       secondary: "Көбірек білу",
       cardLabel: "Қауымдастық",
@@ -234,7 +231,7 @@ export const translations = {
           price: "CHF 390",
           description: "Шекараларды өтетін мүмкіндіктерді құрып жатқан кәсіпкерлерге арналған.",
           features: ["Басым іс-шаралар", "Бизнес желісі", "Мүшелермен таныстыру"],
-          cta: "Мүшелікке қосылыңыз",
+          cta: "БІЗГЕ ҚОСЫЛЫҢЫЗ",
           featured: true,
         },
         {
@@ -326,10 +323,7 @@ export const translations = {
     },
     cta: "Mitglied werden",
     hero: {
-      badge: "Basierend in Schaffhausen, Schweiz",
-      title: "Aufbau dauerhafter kultureller und geschäftlicher Beziehungen.",
-      description:
-        "Das Schweizerisch-Kasachische Kulturzentrum bringt Schweizer und kasachische Unternehmer, Fachleute, Familien und Institutionen zusammen, um Vertrauen, Chancen und langfristige Zusammenarbeit zu fördern.",
+      title: "Willkommen im Schweizerisch-Kasachischen Zentrum",
       primary: "Mitglied werden",
       secondary: "Mehr erfahren",
       cardLabel: "Community",
@@ -385,7 +379,7 @@ export const translations = {
           price: "CHF 390",
           description: "Für Fachleute und Unternehmer, die grenzüberschreitende Chancen aufbauen.",
           features: ["Priorisierter Veranstaltungszugang", "Business Networking", "Mitglieder-Einführungen"],
-          cta: "Mitglied werden",
+          cta: "MACHEN SIE MIT",
           featured: true,
         },
         {
@@ -477,10 +471,7 @@ export const translations = {
     },
     cta: "Стать участником",
     hero: {
-      badge: "Основан в Шаффхаузене, Швейцария",
-      title: "Создание долгосрочных культурных и деловых отношений.",
-      description:
-        "Швейцарско-Казахский культурный центр объединяет швейцарских и казахстанских предпринимателей, специалистов, семьи и учреждения для укрепления доверия, развития возможностей и долгосрочного сотрудничества.",
+      title: "Добро пожаловать в Швейцарско-Казахстанский центр",
       primary: "Стать участником",
       secondary: "Узнать больше",
       cardLabel: "Сообщество",
@@ -536,7 +527,7 @@ export const translations = {
           price: "CHF 390",
           description: "Для профессионалов и предпринимателей, создающих трансграничные возможности.",
           features: ["Приоритетный доступ к событиям", "Бизнес-сеть", "Знакомства с участниками"],
-          cta: "Стать участником",
+          cta: "ПРИСОЕДИНЯЙТЕСЬ К НАМ",
           featured: true,
         },
         {

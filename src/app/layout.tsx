@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Swiss Kazakh Cultural Center",
+  title: "Swiss Kazakh Cultural Center | Switzerland–Kazakhstan",
   description:
     "Swiss Kazakh Cultural Center in Schaffhausen brings people together to build cultural and business relationships between Switzerland and Kazakhstan.",
 };

@@ -5,7 +5,7 @@ import {
   useContext,
   useEffect,
   useMemo,
-  useState,
+  useSyncExternalStore,
   type ReactNode,
 } from "react";
 
@@ -18,28 +18,53 @@ type LocaleContextValue = {
 };
 
 const LocaleContext = createContext<LocaleContextValue | undefined>(undefined);
+const localeListeners = new Set<() => void>();
+let currentLocale: Locale = "en";
+let hasReadSavedLocale = false;
+
+function getLocaleSnapshot(): Locale {
+  if (!hasReadSavedLocale && typeof window !== "undefined") {
+    const saved = window.localStorage.getItem("skcc-locale");
+    if (saved === "en" || saved === "kk" || saved === "de" || saved === "ru") {
+      currentLocale = saved;
+    }
+    hasReadSavedLocale = true;
+  }
+
+  return currentLocale;
+}
+
+function subscribeToLocale(listener: () => void) {
+  localeListeners.add(listener);
+  return () => localeListeners.delete(listener);
+}
+
+function getServerLocaleSnapshot(): Locale {
+  return "en";
+}
+
+function saveLocale(locale: Locale) {
+  currentLocale = locale;
+  hasReadSavedLocale = true;
+  window.localStorage.setItem("skcc-locale", locale);
+  localeListeners.forEach((listener) => listener());
+}
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState<Locale>(() => {
-    if (typeof window === "undefined") {
-      return "en";
-    }
-
-    const saved = window.localStorage.getItem("skcc-locale");
-    return saved === "en" || saved === "kk" || saved === "de" || saved === "ru"
-      ? (saved as Locale)
-      : "en";
-  });
+  const locale = useSyncExternalStore(
+    subscribeToLocale,
+    getLocaleSnapshot,
+    getServerLocaleSnapshot,
+  );
 
   useEffect(() => {
     document.documentElement.lang = locale;
-    window.localStorage.setItem("skcc-locale", locale);
   }, [locale]);
 
   const value = useMemo<LocaleContextValue>(
     () => ({
       locale,
-      setLocale,
+      setLocale: saveLocale,
       t: translations[locale],
     }),
     [locale],

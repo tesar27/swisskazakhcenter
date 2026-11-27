@@ -8,29 +8,29 @@ export function Footer() {
   const { t } = useLocale();
 
   return (
-    <footer id="contact" className="border-t border-slate-200 bg-[#f4efe8]">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.4fr_0.8fr_0.8fr] lg:px-8">
+    <footer className="bg-[#19212c] text-white">
+      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:px-8 lg:grid-cols-[1.4fr_0.8fr_0.8fr] lg:px-12 lg:py-16">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#7a5c31]">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#ff8992]">
             {t.footer.companyName}
           </p>
-          <h3 className="mt-4 text-2xl font-semibold text-[#101828]">
+          <h3 className="mt-4 max-w-md text-2xl font-semibold tracking-tight text-white">
             {t.footer.title}
           </h3>
-          <p className="mt-4 max-w-md text-sm leading-6 text-slate-600">
+          <p className="mt-4 max-w-md text-sm leading-7 text-white/65">
             {t.footer.description}
           </p>
         </div>
 
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-slate-500">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/55">
             {t.footer.contact}
           </p>
-          <ul className="mt-4 space-y-3 text-sm text-slate-700">
+          <ul className="mt-4 space-y-3 text-sm text-white/80">
             <li>{t.footer.address}</li>
             <li>{t.footer.phone}</li>
             <li>
-              <Link href={`mailto:${t.footer.email}`} className="hover:text-[#152640]">
+              <Link href={`mailto:${t.footer.email}`} className="transition hover:text-white">
                 {t.footer.email}
               </Link>
             </li>
@@ -38,13 +38,13 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-slate-500">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/55">
             {t.footer.explore}
           </p>
-          <ul className="mt-4 space-y-3 text-sm text-slate-700">
+          <ul className="mt-4 space-y-3 text-sm text-white/80">
             {t.footer.nav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="hover:text-[#152640]">
+                <Link href={item.href} className="transition hover:text-white">
                   {item.label}
                 </Link>
               </li>

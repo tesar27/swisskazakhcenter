@@ -31,9 +31,20 @@ export function Hero() {
               {t.hero.title}
             </h1>
 
-            <ul className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm font-semibold uppercase tracking-[0.16em] text-white">
-              {t.hero.focusAreas.map((area) => (
-                <li key={area}>{area}</li>
+            <ul className="mt-9 flex flex-wrap gap-3">
+              {t.hero.focusAreas.map((area, index) => (
+                <li key={area}>
+                  <button
+                    type="button"
+                    className={`inline-flex min-h-12 items-center justify-center px-6 py-3 text-sm font-semibold text-white transition focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white ${
+                      index === 0
+                        ? "bg-[#c62838] hover:bg-[#a91f2d]"
+                        : "border border-white/50 hover:border-white hover:bg-white/10"
+                    }`}
+                  >
+                    {area}
+                  </button>
+                </li>
               ))}
             </ul>
 

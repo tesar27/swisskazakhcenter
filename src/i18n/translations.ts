@@ -7,11 +7,11 @@ export const localeLabels: Record<Locale, string> = {
   ru: "Russian",
 };
 
-export const localeFlags: Record<Locale, string> = {
-  en: "🇬🇧",
-  kk: "🇰🇿",
-  de: "🇩🇪",
-  ru: "🇷🇺",
+export const localeAbbreviations: Record<Locale, string> = {
+  en: "EN",
+  kk: "KZ",
+  de: "DE",
+  ru: "RU",
 };
 
 export const localeOrder: Locale[] = ["en", "kk", "de", "ru"];

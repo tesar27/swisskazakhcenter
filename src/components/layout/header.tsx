@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { navigation } from "@/data/site-content";
 import { useLocale } from "@/hooks/use-locale";
-import { localeFlags, localeLabels, localeOrder } from "@/i18n/translations";
+import { localeAbbreviations, localeLabels, localeOrder } from "@/i18n/translations";
 
 const localeButtonClasses =
   "flex items-center gap-2 border border-[#e7e2dc] bg-white px-2.5 py-2 text-sm font-medium text-[#19212c] transition hover:border-[#c62838] hover:text-[#c62838]";
@@ -67,14 +67,14 @@ export function Header() {
               priority
               sizes="88px"
               quality={100}
-              className="h-full w-full object-contain"
+              className="h-full w-full translate-x-[35%] scale-150 object-contain"
             />
           </div>
         </Link>
 
         <nav
           id="primary-navigation"
-          className={`absolute left-0 right-0 top-full flex-col border-t border-[#eee9e2] bg-white px-5 py-3 shadow-lg md:static md:flex md:translate-x-0 md:flex-row md:items-center md:gap-6 md:border-0 md:bg-transparent md:p-0 md:shadow-none lg:gap-8 ${
+          className={`absolute left-0 right-0 top-full flex-col border-t border-[#eee9e2] bg-white px-5 py-3 shadow-lg md:static md:flex md:flex-1 md:translate-x-0 md:flex-row md:items-center md:justify-center md:gap-6 md:border-0 md:bg-transparent md:p-0 md:shadow-none lg:gap-8 ${
             isMenuOpen ? "flex" : "hidden"
           } md:flex`}
         >
@@ -82,7 +82,7 @@ export function Header() {
             <Link
               key={item.key}
               href={item.href}
-              className="border-b border-[#eee9e2] py-3 text-sm font-medium text-[#3d4855] transition hover:text-[#c62838] md:border-0 md:py-2"
+              className="border-b border-[#eee9e2] py-3 text-sm font-medium uppercase text-[#3d4855] transition hover:text-[#c62838] md:border-0 md:py-2"
               onClick={() => setIsMenuOpen(false)}
             >
               {t.nav[item.key]}
@@ -121,7 +121,7 @@ export function Header() {
               onClick={() => setIsOpen((current) => !current)}
             >
               <span aria-hidden="true" className="text-lg leading-none">
-                {localeFlags[locale]}
+                {localeAbbreviations[locale]}
               </span>
             </button>
 
@@ -148,7 +148,7 @@ export function Header() {
                   }}
                 >
                   <span aria-hidden="true" className="text-base leading-none">
-                    {localeFlags[option]}
+                    {localeAbbreviations[option]}
                   </span>
                   <span>{localeLabels[option]}</span>
                 </button>

@@ -1,8 +1,8 @@
-import { About } from "@/components/home/about";
-import { Events } from "@/components/home/events";
+// import { About } from "@/components/home/about";
+// import { Events } from "@/components/home/events";
 import { Hero } from "@/components/home/hero";
 import { Membership } from "@/components/home/membership";
-import { Network } from "@/components/home/network";
+// import { Network } from "@/components/home/network";
 import { Newsletter } from "@/components/home/newsletter";
 import { SignupBanner } from "@/components/home/signup-banner";
 import { Sponsors } from "@/components/home/sponsors";
@@ -17,9 +17,9 @@ export default function Home() {
         <Hero />
         <SignupBanner />
         <Sponsors />
-        <About />
+        {/* <About />
         <Network />
-        <Events />
+        <Events /> */}
         <Membership />
         <Newsletter />
       </main>

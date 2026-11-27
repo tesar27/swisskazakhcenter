@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: ['192.168.1.106'],
   cacheComponents: true,
   partialPrefetching: true,
+  images: {
+    qualities: [75, 100],
+  },
   turbopack: {
     rules: {
       "*.css": {

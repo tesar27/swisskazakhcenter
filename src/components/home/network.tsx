@@ -7,7 +7,7 @@ export function Network() {
   const { t } = useLocale();
 
   return (
-    <section id="network" className="bg-[#19212c] py-20 text-white sm:py-24">
+    <section id="networking" className="bg-[#19212c] py-20 text-white sm:py-24">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:px-12">
         <div className="flex min-h-72 flex-col justify-between border-l-2 border-[#c62838] bg-white/[0.04] p-7 sm:p-9">
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#ff8992]">

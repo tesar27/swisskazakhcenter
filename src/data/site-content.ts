@@ -1,10 +1,10 @@
 export const navigation = [
-  { label: "About", href: "#about" },
-  { label: "Membership", href: "#membership" },
-  { label: "Events", href: "#events" },
-  { label: "Network", href: "#network" },
-  { label: "Contact", href: "#contact" },
-];
+  { key: "about", label: "About", href: "#about" },
+  { key: "membership", label: "Membership", href: "#membership" },
+  { key: "sponsorship", label: "Sponsorship", href: "#sponsorship" },
+  { key: "events", label: "Events", href: "#events" },
+  { key: "networking", label: "Networking", href: "#networking" },
+] as const;
 
 export const stats = [
   { value: "Schaffhausen", label: "Base in Switzerland" },
@@ -50,7 +50,7 @@ export const memberships = [
     price: "CHF 390",
     description: "Designed for professionals and entrepreneurs building cross-border opportunities.",
     features: ["Priority event access", "Business networking", "Member introductions"],
-    cta: "Become a Member",
+    cta: "JOIN US",
     featured: true,
   },
   {

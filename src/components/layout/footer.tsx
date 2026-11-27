@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 
+import { navigation } from "@/data/site-content";
 import { useLocale } from "@/hooks/use-locale";
 
 export function Footer() {
@@ -42,10 +43,10 @@ export function Footer() {
             {t.footer.explore}
           </p>
           <ul className="mt-4 space-y-3 text-sm text-white/80">
-            {t.footer.nav.map((item) => (
-              <li key={item.href}>
+            {navigation.map((item) => (
+              <li key={item.key}>
                 <Link href={item.href} className="transition hover:text-white">
-                  {item.label}
+                  {t.nav[item.key]}
                 </Link>
               </li>
             ))}

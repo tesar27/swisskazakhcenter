@@ -26,18 +26,22 @@ export function Hero() {
 
         <div className="mx-auto w-full max-w-7xl px-5 py-24 sm:px-8 lg:px-12">
           <div className="max-w-3xl">
-            <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.24em] text-white/85">
-              <span className="h-px w-9 bg-[#ed3346]" />
-            {t.hero.badge}
-            </p>
+            {"badge" in t.hero && (
+              <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.24em] text-white/85">
+                <span className="h-px w-9 bg-[#ed3346]" />
+                {t.hero.badge}
+              </p>
+            )}
 
             <h1 className="mt-7 max-w-3xl text-4xl font-semibold leading-[1.08] tracking-[-0.045em] text-white sm:text-6xl lg:text-7xl">
-            {t.hero.title}
+              {t.hero.title}
             </h1>
 
-            <p className="mt-7 max-w-2xl text-base leading-8 text-white/80 sm:text-lg">
-            {t.hero.description}
-            </p>
+            {"description" in t.hero && (
+              <p className="mt-7 max-w-2xl text-base leading-8 text-white/80 sm:text-lg">
+                {t.hero.description}
+              </p>
+            )}
 
             <div className="mt-9 flex flex-wrap gap-3">
               <Link

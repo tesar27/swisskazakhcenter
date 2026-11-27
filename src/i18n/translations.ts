@@ -21,16 +21,13 @@ export const translations = {
     nav: {
       about: "About",
       membership: "Membership",
+      sponsorship: "Sponsorship",
       events: "Events",
-      network: "Network",
-      contact: "Contact",
+      networking: "Networking",
     },
     cta: "Become a member",
     hero: {
-      badge: "Based in Schaffhausen, Switzerland",
-      title: "Building lasting cultural and business relationships.",
-      description:
-        "The Swiss Kazakh Cultural Center brings together Swiss and Kazakh entrepreneurs, professionals, families, and institutions to create trust, opportunity, and long-term collaboration.",
+      title: "Welcome to the Swiss-Kazakh Center",
       primary: "Become a member",
       secondary: "Learn more",
       cardLabel: "Community",
@@ -86,7 +83,7 @@ export const translations = {
           price: "CHF 390",
           description: "Designed for professionals and entrepreneurs building cross-border opportunities.",
           features: ["Priority event access", "Business networking", "Member introductions"],
-          cta: "Become a Member",
+          cta: "JOIN US",
           featured: true,
         },
         {
@@ -160,11 +157,6 @@ export const translations = {
       address: "Schaffhausen, Switzerland",
       email: "hello@swisskazakhcenter.ch",
       phone: "+41 52 000 00 00",
-      nav: [
-        { label: "About", href: "#about" },
-        { label: "Membership", href: "#membership" },
-        { label: "Events", href: "#events" },
-      ],
     },
     stats: [
       { value: "Schaffhausen", label: "Base in Switzerland" },
@@ -177,9 +169,9 @@ export const translations = {
     nav: {
       about: "Ақпарат",
       membership: "Мүшелік",
+      sponsorship: "Демеушілік",
       events: "Іс-шаралар",
-      network: "Желі",
-      contact: "Байланыс",
+      networking: "Байланыстар",
     },
     cta: "Мүшелікке қосылыңыз",
     hero: {
@@ -316,11 +308,6 @@ export const translations = {
       address: "Шаффхаузен, Швейцария",
       email: "hello@swisskazakhcenter.ch",
       phone: "+41 52 000 00 00",
-      nav: [
-        { label: "Ақпарат", href: "#about" },
-        { label: "Мүшелік", href: "#membership" },
-        { label: "Іс-шаралар", href: "#events" },
-      ],
     },
     stats: [
       { value: "Шаффхаузен", label: "Швейцариядағы базасы" },
@@ -333,9 +320,9 @@ export const translations = {
     nav: {
       about: "Über uns",
       membership: "Mitgliedschaft",
+      sponsorship: "Sponsoring",
       events: "Veranstaltungen",
-      network: "Netzwerk",
-      contact: "Kontakt",
+      networking: "Networking",
     },
     cta: "Mitglied werden",
     hero: {
@@ -472,11 +459,6 @@ export const translations = {
       address: "Schaffhausen, Schweiz",
       email: "hello@swisskazakhcenter.ch",
       phone: "+41 52 000 00 00",
-      nav: [
-        { label: "Über uns", href: "#about" },
-        { label: "Mitgliedschaft", href: "#membership" },
-        { label: "Veranstaltungen", href: "#events" },
-      ],
     },
     stats: [
       { value: "Schaffhausen", label: "Standort in der Schweiz" },
@@ -489,9 +471,9 @@ export const translations = {
     nav: {
       about: "О нас",
       membership: "Членство",
+      sponsorship: "Спонсорство",
       events: "Мероприятия",
-      network: "Сеть",
-      contact: "Контакты",
+      networking: "Нетворкинг",
     },
     cta: "Стать участником",
     hero: {
@@ -628,11 +610,6 @@ export const translations = {
       address: "Шаффхаузен, Швейцария",
       email: "hello@swisskazakhcenter.ch",
       phone: "+41 52 000 00 00",
-      nav: [
-        { label: "О нас", href: "#about" },
-        { label: "Членство", href: "#membership" },
-        { label: "Мероприятия", href: "#events" },
-      ],
     },
     stats: [
       { value: "Шаффхаузен", label: "База в Швейцарии" },

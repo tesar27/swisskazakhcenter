@@ -10,6 +10,7 @@ export function Membership() {
 
   return (
     <section id="membership" className="bg-[#f7f4ef] py-20 sm:py-24">
+      <span id="sponsorship" className="block scroll-mt-28" aria-hidden="true" />
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <SectionHeading
           eyebrow={t.membership.eyebrow}

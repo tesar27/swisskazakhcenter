@@ -4,12 +4,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
-import {
-  localeFlags,
-  localeLabels,
-  localeOrder,
-} from "@/i18n/translations";
+import { navigation } from "@/data/site-content";
 import { useLocale } from "@/hooks/use-locale";
+import { localeFlags, localeLabels, localeOrder } from "@/i18n/translations";
 
 const localeButtonClasses =
   "flex items-center gap-2 border border-[#e7e2dc] bg-white px-2.5 py-2 text-sm font-medium text-[#19212c] transition hover:border-[#c62838] hover:text-[#c62838]";
@@ -47,17 +44,21 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-white shadow-[0_1px_0_rgba(25,33,44,0.08)]">
-      <div className="bg-[#1b3653] text-white">
+      {/* <div className="bg-[#1b3653] text-white">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] sm:px-8 lg:px-12">
           <span>Switzerland · Kazakhstan</span>
           <span className="hidden text-white/75 sm:inline">
             {t.footer.address}
           </span>
         </div>
-      </div>
+      </div> */}
 
       <div className="relative mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2 sm:px-8 lg:px-12">
-        <Link href="/" className="flex shrink-0 items-center" aria-label="Swiss Kazakh Cultural Center home">
+        <Link
+          href="/"
+          className="flex shrink-0 items-center"
+          aria-label="Swiss Kazakh Cultural Center home"
+        >
           <div className="relative h-20 w-20 overflow-visible sm:h-[5.5rem] sm:w-[5.5rem]">
             <Image
               src="/logo.png"
@@ -77,28 +78,18 @@ export function Header() {
             isMenuOpen ? "flex" : "hidden"
           } md:flex`}
         >
-          {Object.entries(t.nav).map(([key, label]) => (
+          {navigation.map((item) => (
             <Link
-              key={key}
-              href={
-                key === "about"
-                  ? "#about"
-                  : key === "membership"
-                    ? "#membership"
-                    : key === "events"
-                      ? "#events"
-                      : key === "network"
-                        ? "#network"
-                        : "#contact"
-              }
+              key={item.key}
+              href={item.href}
               className="border-b border-[#eee9e2] py-3 text-sm font-medium text-[#3d4855] transition hover:text-[#c62838] md:border-0 md:py-2"
               onClick={() => setIsMenuOpen(false)}
             >
-              {label}
+              {t.nav[item.key]}
             </Link>
           ))}
           <Link
-            href="#membership"
+            href="#sponsorship"
             className="mt-3 inline-flex min-h-11 items-center justify-center bg-[#c62838] px-5 text-sm font-semibold text-white transition hover:bg-[#a91f2d] md:hidden"
             onClick={() => setIsMenuOpen(false)}
           >
@@ -166,7 +157,7 @@ export function Header() {
           </div>
 
           <Link
-            href="#membership"
+            href="#sponsorship"
             className="hidden min-h-11 min-w-[160px] items-center justify-center bg-[#c62838] px-5 text-sm font-semibold text-white transition hover:bg-[#a91f2d] md:inline-flex"
           >
             {t.cta}

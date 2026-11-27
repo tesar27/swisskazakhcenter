@@ -36,6 +36,25 @@ export const translations = {
       missionText:
         "To connect Swiss and Kazakh people through culture, business, and trusted relationships that create real long-term value.",
     },
+    news: {
+      sectionLabel: "News and events",
+      featuredLabel: "Featured news",
+      featuredTitle: "Bringing the Swiss and Kazakh communities together",
+      featuredLink: "Learn about the center",
+      eventsLink: "Explore events",
+      upcoming: {
+        heading: "Upcoming events",
+        date: "12 Feb 2027 | 10:00 AM - 12:00 PM",
+        location: "Schaffhausen, Switzerland",
+        title: "Swiss-Kazakh community gathering",
+      },
+      past: {
+        heading: "Past events",
+        date: "15 Nov 2026 | 06:00 PM - 08:00 PM",
+        location: "Zurich, Switzerland",
+        title: "An evening of cultural exchange",
+      },
+    },
     about: {
       eyebrow: "About the Center",
       title: "A trusted bridge between Swiss and Kazakh communities",
@@ -183,6 +202,25 @@ export const translations = {
       mission: "Миссия",
       missionText:
         "Швейцариялық және қазақстандық адамдарды мәдениет, бизнес және сенімді қарым-қатынастар арқылы біріктіру, бұл ұзақ мерзімді құндылық жасайды.",
+    },
+    news: {
+      sectionLabel: "Жаңалықтар мен іс-шаралар",
+      featuredLabel: "Басты жаңалық",
+      featuredTitle: "Швейцария мен Қазақстан қауымдастықтарын біріктіру",
+      featuredLink: "Орталық туралы біліңіз",
+      eventsLink: "Іс-шараларды қарау",
+      upcoming: {
+        heading: "Алдағы іс-шаралар",
+        date: "12 ақпан 2027 | 10:00 - 12:00",
+        location: "Шаффхаузен, Швейцария",
+        title: "Швейцария-Қазақстан қауымдастығының кездесуі",
+      },
+      past: {
+        heading: "Өткен іс-шаралар",
+        date: "15 қараша 2026 | 18:00 - 20:00",
+        location: "Цюрих, Швейцария",
+        title: "Мәдени алмасу кеші",
+      },
     },
     about: {
       eyebrow: "Орталық туралы",
@@ -332,6 +370,25 @@ export const translations = {
       missionText:
         "Menschen aus der Schweiz und Kasachstan durch Kultur, Geschäft und vertrauensvolle Beziehungen verbinden, damit echte langfristige Werte entstehen.",
     },
+    news: {
+      sectionLabel: "Neuigkeiten und Veranstaltungen",
+      featuredLabel: "Aktuelle Meldung",
+      featuredTitle: "Die Schweizer und kasachische Gemeinschaft verbinden",
+      featuredLink: "Mehr über das Zentrum",
+      eventsLink: "Veranstaltungen entdecken",
+      upcoming: {
+        heading: "Kommende Veranstaltungen",
+        date: "12. Februar 2027 | 10:00 - 12:00",
+        location: "Schaffhausen, Schweiz",
+        title: "Treffen der Schweizerisch-Kasachischen Gemeinschaft",
+      },
+      past: {
+        heading: "Vergangene Veranstaltungen",
+        date: "15. November 2026 | 18:00 - 20:00",
+        location: "Zürich, Schweiz",
+        title: "Ein Abend des kulturellen Austauschs",
+      },
+    },
     about: {
       eyebrow: "Über das Zentrum",
       title: "Eine vertrauensvolle Brücke zwischen Schweizer und kasachischer Gemeinschaft",
@@ -479,6 +536,25 @@ export const translations = {
       mission: "Миссия",
       missionText:
         "Соединять людей Швейцарии и Казахстана через культуру, бизнес и доверительные отношения, создавая ценность на долгие годы.",
+    },
+    news: {
+      sectionLabel: "Новости и мероприятия",
+      featuredLabel: "Главная новость",
+      featuredTitle: "Объединяя сообщества Швейцарии и Казахстана",
+      featuredLink: "Узнать о центре",
+      eventsLink: "Смотреть мероприятия",
+      upcoming: {
+        heading: "Предстоящие мероприятия",
+        date: "12 февраля 2027 | 10:00 - 12:00",
+        location: "Шаффхаузен, Швейцария",
+        title: "Встреча швейцарско-казахстанского сообщества",
+      },
+      past: {
+        heading: "Прошедшие мероприятия",
+        date: "15 ноября 2026 | 18:00 - 20:00",
+        location: "Цюрих, Швейцария",
+        title: "Вечер культурного обмена",
+      },
     },
     about: {
       eyebrow: "О центре",

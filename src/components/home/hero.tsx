@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import { News } from "@/components/home/news";
 import { useLocale } from "@/hooks/use-locale";
 
 export function Hero() {
@@ -55,7 +56,9 @@ export function Hero() {
         </div>
       </section>
 
-      <div className="border-b border-[#e7e2dc] bg-white">
+      <News />
+
+      {/* <div className="border-b border-[#e7e2dc] bg-white">
         <div className="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-y divide-[#e7e2dc] px-5 sm:grid-cols-4 sm:divide-y-0 sm:px-8 lg:px-12">
           {t.stats.map((stat) => (
             <div key={stat.label} className="px-4 py-5 sm:px-6 sm:py-6">
@@ -68,7 +71,7 @@ export function Hero() {
             </div>
           ))}
         </div>
-      </div>
+      </div> */}
     </>
   );
 }

@@ -27,7 +27,7 @@ export const translations = {
     },
     cta: "Become a member",
     hero: {
-      title: "Welcome to the Swiss-Kazakh Center",
+      titleLines: ["Welcome to the", "Swiss-Kazakh Center"],
       primary: "Become a member",
       secondary: "Learn more",
       focusAreas: ["Culture", "Education", "Networking"],
@@ -214,7 +214,7 @@ export const translations = {
     },
     cta: "Мүшелікке қосылыңыз",
     hero: {
-      title: "Швейцария-Қазақстан орталығына қош келдіңіз",
+      titleLines: ["Қош келдіңіз", "Швейцария-Қазақстан орталығына"],
       primary: "Мүшелікке қосылыңыз",
       secondary: "Көбірек білу",
       focusAreas: ["Мәдениет", "Білім", "Байланыс"],
@@ -401,7 +401,7 @@ export const translations = {
     },
     cta: "Mitglied werden",
     hero: {
-      title: "Willkommen im Schweizerisch-Kasachischen Zentrum",
+      titleLines: ["Willkommen im", "Schweizerisch-Kasachischen Zentrum"],
       primary: "Mitglied werden",
       secondary: "Mehr erfahren",
       focusAreas: ["Kultur", "Bildung", "Networking"],
@@ -588,7 +588,7 @@ export const translations = {
     },
     cta: "Стать участником",
     hero: {
-      title: "Добро пожаловать в Швейцарско-Казахстанский центр",
+      titleLines: ["Добро пожаловать в", "Швейцарско-Казахстанский центр"],
       primary: "Стать участником",
       secondary: "Узнать больше",
       focusAreas: ["Культура", "Образование", "Нетворкинг"],

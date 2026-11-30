@@ -22,25 +22,25 @@ export function Hero() {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(13,25,42,0.94)_0%,rgba(13,25,42,0.77)_48%,rgba(13,25,42,0.16)_100%),linear-gradient(0deg,rgba(13,25,42,0.55),transparent_35%)]"
+          className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(13,25,42,0.42)_0%,rgba(13,25,42,0.20)_48%,rgba(13,25,42,0.08)_100%),linear-gradient(0deg,rgba(13,25,42,0.35),transparent_35%)]"
         />
 
         <div className="mx-auto w-full max-w-7xl px-5 py-24 sm:px-8 lg:px-12">
-          <div className="max-w-3xl">
-            <h1 className="mt-7 max-w-3xl text-4xl font-semibold leading-[1.08] tracking-[-0.045em] text-white sm:text-6xl lg:text-7xl">
-              {t.hero.title}
+          <div className="mx-auto max-w-3xl text-center">
+            <h1 className="mx-auto mt-7 max-w-3xl text-4xl font-semibold leading-[1.08] tracking-[-0.045em] text-white sm:text-6xl lg:text-7xl">
+              {t.hero.titleLines.map((line) => (
+                <span key={line} className="block">
+                  {line}
+                </span>
+              ))}
             </h1>
 
-            <ul className="mt-9 flex flex-wrap gap-3">
-              {t.hero.focusAreas.map((area, index) => (
+            <ul className="mt-9 flex flex-wrap justify-center gap-5">
+              {t.hero.focusAreas.map((area) => (
                 <li key={area}>
                   <button
                     type="button"
-                    className={`inline-flex min-h-12 items-center justify-center px-6 py-3 text-sm font-semibold text-white transition focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white ${
-                      index === 0
-                        ? "bg-[#c62838] hover:bg-[#a91f2d]"
-                        : "border border-white/50 hover:border-white hover:bg-white/10"
-                    }`}
+                    className="inline-flex min-h-12 items-center justify-center border border-white/50 px-6 py-3 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
                   >
                     {area}
                   </button>

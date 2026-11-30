@@ -35,12 +35,12 @@ export function Hero() {
               ))}
             </h1>
 
-            <ul className="mt-9 flex flex-wrap justify-center gap-5">
+            <ul className="mt-9 flex flex-wrap justify-center gap-8">
               {t.hero.focusAreas.map((area) => (
-                <li key={area}>
+                <li key={area} className="w-40 sm:w-44">
                   <button
                     type="button"
-                    className="inline-flex min-h-12 items-center justify-center border border-white/50 px-6 py-3 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                    className="inline-flex min-h-12 w-full items-center justify-center border-2 border-white/80 bg-white/15 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:border-white hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
                   >
                     {area}
                   </button>

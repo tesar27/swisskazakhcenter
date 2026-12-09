@@ -144,3 +144,31 @@ secondary links in this component are commented out.
 
 Visit the new URL and test each link, including the mobile menu and language
 switcher. Keep focus styles and accessible text when restyling links.
+
+## Change focus-area image sizes
+
+Gallery sizing for Culture, Education and Networking is controlled in
+`src/components/home/focus-area-page.tsx`. Culture and Education use a single
+image column within `w-[92%] sm:w-[88%] max-w-4xl`, making each photo about twice
+as wide as the previous two-column layout on desktop. Networking uses a wider
+`w-full max-w-6xl` gallery, with one column below `xl` and two columns at `xl`;
+the wider gallery and fewer columns make each desktop image about twice as wide
+as before. Change these wrapper width and grid-column classes to adjust the
+displayed image sizes.
+
+Each image box uses `aspect-[3/2]` and `object-cover`. Change the aspect ratio
+to make the boxes taller or wider. `object-cover` fills each box without
+distorting the photo, cropping it as needed. For the best fit, use images around
+3:2 and at least 1200 × 800 pixels.
+
+All image boxes use the same `aspect-[3/2]` ratio. Adjust the gap classes to
+change the spacing between photos. The layout classes are selected by
+`labelIndex` (`0` Culture, `1` Education, `2` Networking), so they can be
+customized for one page without changing the others.
+
+To replace a page's photos, edit its entry in `focusAreaImages` in
+`src/data/focus-areas.ts` and update each `alt` description. Put the image in
+`public/` and reference it from the site root, for example `/culture1.jpg`. The
+`sizes` prop on `<Image>` describes the expected rendered width to the browser
+for image delivery; update it if you change the gallery's responsive layout.
+It does not set the image's displayed dimensions.

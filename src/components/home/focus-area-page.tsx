@@ -12,6 +12,16 @@ export function FocusAreaPage({ labelIndex }: { labelIndex: 0 | 1 | 2 }) {
   const { locale, t } = useLocale();
   const content = focusAreaContent[locale];
   const area = content.areas[labelIndex];
+  const isNetworking = labelIndex === 2;
+  const galleryWidth = isNetworking
+    ? "w-full max-w-6xl"
+    : "w-[92%] max-w-4xl sm:w-[88%]";
+  const galleryColumns = isNetworking
+    ? "grid gap-5 sm:grid-cols-1 sm:gap-8 xl:grid-cols-2"
+    : "grid gap-5 sm:gap-8";
+  const imageSizes = isNetworking
+    ? "(min-width: 1280px) 576px, (min-width: 1024px) calc(100vw - 96px), (min-width: 640px) calc(100vw - 64px), calc(92vw - 36px)"
+    : "(min-width: 1082px) 896px, (min-width: 640px) calc(88vw - 56px), calc(92vw - 36px)";
 
   return (
     <>
@@ -36,15 +46,20 @@ export function FocusAreaPage({ labelIndex }: { labelIndex: 0 | 1 | 2 }) {
             ))}
           </div>
 
-          <figure className="mx-auto mt-10 w-[92%] max-w-4xl sm:mt-14 sm:w-[88%]">
-            <div className="grid gap-5 sm:grid-cols-2 sm:gap-8 lg:grid-cols-3">
+          <figure
+            className={`mx-auto mt-10 ${galleryWidth} sm:mt-14`}
+          >
+            <div className={galleryColumns}>
               {focusAreaImages[labelIndex].map((image) => (
-                <div key={image.src} className="relative aspect-[3/2] overflow-hidden bg-[#e7e2dc]">
+                <div
+                  key={image.src}
+                  className="relative aspect-[3/2] overflow-hidden bg-[#e7e2dc]"
+                >
                   <Image
                     src={image.src}
                     alt={image.alt}
                     fill
-                    sizes="(min-width: 1024px) 290px, (min-width: 640px) 40vw, 100vw"
+                    sizes={imageSizes}
                     className="object-cover"
                   />
                 </div>
@@ -110,7 +125,9 @@ export function FocusAreaPage({ labelIndex }: { labelIndex: 0 | 1 | 2 }) {
 
           <section className="mx-auto mt-14 max-w-5xl border-t border-[#e7e2dc] pt-8 sm:mt-16">
             <div className="mt-10 border-l-2 border-[#c62838] pl-5">
-              <p className="font-semibold text-[#1b3653]">{content.invitation}</p>
+              <p className="font-semibold text-[#1b3653]">
+                {content.invitation}
+              </p>
               <Link
                 href="/#membership"
                 className="mt-2 inline-block text-sm font-semibold text-[#c62838] underline underline-offset-4 transition hover:text-[#a91f2d] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c62838]"

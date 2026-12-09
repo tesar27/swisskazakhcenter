@@ -1,5 +1,8 @@
 "use client";
 
+import Link from "next/link";
+
+import { sponsorshipWorkflowCopy } from "@/data/sponsorship-workflow";
 import { useLocale } from "@/hooks/use-locale";
 
 const sponsorStyles = [
@@ -12,10 +15,15 @@ const sponsorStyles = [
 ];
 
 export function Sponsors() {
-  const { t } = useLocale();
+  const { locale, t } = useLocale();
+  const copy = sponsorshipWorkflowCopy[locale];
 
   return (
-    <section aria-labelledby="sponsors-heading" className="bg-white py-20 sm:py-24">
+    <section
+      id="sponsorship"
+      aria-labelledby="sponsors-heading"
+      className="bg-white py-20 sm:py-24"
+    >
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <h2
           id="sponsors-heading"
@@ -35,6 +43,14 @@ export function Sponsors() {
             </li>
           ))}
         </ul>
+        <div className="mt-14 text-center">
+          <Link
+            href="/sponsorship/apply"
+            className="inline-flex min-h-12 items-center justify-center bg-[#1b3653] px-7 text-sm font-semibold text-white transition hover:bg-[#102940] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1b3653]"
+          >
+            {copy.becomeSponsor}
+          </Link>
+        </div>
       </div>
     </section>
   );

@@ -22,7 +22,9 @@ and build, then check the site on mobile and desktop.
 - `src/components/layout/`: header and footer.
 - `src/i18n/translations.ts`: most visible text in English, Kazakh, German and
   Russian. Update all four languages when changing translated text.
-- `material/`: source copy for the Culture, Education and Business sections.
+- `material/`: source copy for the About, Culture, Education and Business pages.
+- `src/app/about/page.tsx` and `src/data/about-page.ts`: About page layout,
+  translations and board-member order. Board images are in `public/BM*.png`.
 - `src/data/focus-areas.ts`: translated editorial text and image paths for the
   Culture, Education and Networking pages.
 - `src/data/site-content.ts`: header and footer navigation destinations.
@@ -139,8 +141,9 @@ secondary links in this component are commented out.
    `src/data/site-content.ts`. For home page sections, use paths such as
    `/#membership` rather than `#membership` so links also work from new pages.
    The header's separate sponsorship links in `header.tsx` need the same change.
-   A section link works only when its matching `id` is rendered; About, Events
-   and Networking are currently commented out on the home page.
+   A section link works only when its matching `id` is rendered; Events and
+   Networking are currently commented out on the home page. About links to the
+   separate `/about` page.
 
 Visit the new URL and test each link, including the mobile menu and language
 switcher. Keep focus styles and accessible text when restyling links.

@@ -39,7 +39,7 @@ export function News() {
               {t.news.featuredTitle}
             </h2>
             <Link
-              href="#about"
+              href="/about"
               className="mt-6 w-fit text-sm font-semibold underline decoration-white/60 underline-offset-4 transition hover:decoration-white"
             >
               {t.news.featuredLink}

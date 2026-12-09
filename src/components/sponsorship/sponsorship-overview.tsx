@@ -9,7 +9,10 @@ import { useLocale } from "@/hooks/use-locale";
 
 export function SponsorshipOverview() {
   const { locale } = useLocale();
-  const copy = sponsorshipWorkflowCopy[locale];
+  const copy =
+    sponsorshipWorkflowCopy[locale] ?? sponsorshipWorkflowCopy.en;
+  const overviewSteps =
+    copy.overviewSteps ?? sponsorshipWorkflowCopy.en.overviewSteps;
 
   return (
     <>
@@ -37,7 +40,7 @@ export function SponsorshipOverview() {
               {copy.processTitle}
             </h2>
             <ol className="mt-7 grid gap-x-8 sm:grid-cols-3">
-              {copy.overviewSteps.map((step, index) => (
+              {overviewSteps.map((step, index) => (
                 <li
                   key={step.title}
                   className="border-t border-[#e7e2dc] py-5 sm:py-6"

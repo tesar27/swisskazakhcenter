@@ -1,0 +1,146 @@
+# Project guide
+
+## Run and check
+
+From the project folder:
+
+```bash
+pnpm install      # first setup
+pnpm dev          # http://localhost:3000
+pnpm lint         # check code
+pnpm build        # check the production build
+```
+
+Save changes to see them in the development server. Before publishing, run lint
+and build, then check the site on mobile and desktop.
+
+## Where to make changes
+
+- `src/app/page.tsx`: home page and section order. Some sections are commented
+  out; uncomment their imports and components to show them.
+- `src/components/home/`: home page sections. `hero.tsx` also renders News.
+- `src/components/layout/`: header and footer.
+- `src/i18n/translations.ts`: most visible text in English, Kazakh, German and
+  Russian. Update all four languages when changing translated text.
+- `material/`: source copy for the Culture, Education and Business sections.
+- `src/data/focus-areas.ts`: translated editorial text and image paths for the
+  Culture, Education and Networking pages.
+- `src/data/site-content.ts`: header and footer navigation destinations.
+- `src/app/globals.css`: shared styles and colors. Most component styling uses
+  Tailwind classes directly in the component.
+- `public/`: images, referenced from the site root (e.g. `/hero-landscape.jpg`).
+
+## Change text in all languages
+
+1. In `src/i18n/translations.ts`, find the text or its key. For example,
+   `hero.titleLines` controls the hero heading and `hero.focusAreas` controls
+   the button labels.
+2. Update the same key in all four sections: `en` (English), `kk` (Kazakh),
+   `de` (German), and `ru` (Russian). Keep keys and array item order consistent
+   across languages. Changes are not translated automatically.
+3. For new text, add the same key to each language and use it in a client
+   component via `const { t } = useLocale()` and, for example,
+   `{t.hero.primary}`. Reuse an existing key where appropriate.
+4. Run `pnpm dev` and use the header language selector to check each translation,
+   including longer text on mobile. Run `pnpm lint` and `pnpm build` before
+   publishing.
+
+Some text is hard-coded in components or page metadata. Search the project for
+the displayed text; move user-facing component text into the translations file
+when it needs to change with the language. Navigation URLs are separate from
+translated labels and are edited in `src/data/site-content.ts`.
+
+## Darken or lighten the hero
+
+In `src/components/home/hero.tsx`, find the overlay `<div>` immediately after
+the hero `<Image>`. Its `bg-[linear-gradient(...)]` contains several
+`rgba(13,25,42,...)` colors. The last number is opacity: `0` is transparent and
+`1` is fully opaque. Increase values such as `0.42` or `0.35` to darken that
+part of the image; decrease them to lighten it. The gradient varies across the
+image, so adjust its stops individually and keep the white text readable.
+Replace `public/hero-landscape.jpg` or change the image's `src` to use another
+background.
+
+## Adjust the large viewport
+
+The homepage hero in `src/components/home/hero.tsx` uses
+`min-h-[min(760px,calc(100svh-7rem))]`: it fills the small viewport height
+(`100svh`) minus approximately `7rem` for the header, up to 760px. Its
+`py-24` padding and content can make it taller on smaller screens. Adjust
+`760px`, `7rem`, or the padding to change the effect; check mobile as well as
+desktop. The background uses a `fill` image with `object-cover`, so it crops
+instead of stretching.
+
+The three focus-area pages use `min-h-dvh` on their main content so even a short
+page fills at least the dynamic viewport height; content can grow beyond it.
+Their editorial text is constrained to `max-w-5xl` and the photo gallery to the
+narrower `max-w-4xl` and 92% (88% on larger screens) of the available width,
+with responsive side padding. Edit these classes in
+`src/components/home/focus-area-page.tsx` to adjust the margins. Their
+photographs use the matching `culture1`/`culture2`, `education1`/`education2`,
+and `networking1`/`networking2`/`networking3` files in `public/`.
+
+## Move the hero buttons
+
+In `src/components/home/hero.tsx`, find the `<ul>` containing
+`t.hero.focusAreas`:
+
+- Change `mt-9` to adjust the space above the buttons (`mt-12` moves them down).
+- Change `justify-center` to `justify-start` or `justify-end` to align the row.
+- Change `gap-8` to adjust spacing between buttons; change `w-40 sm:w-44` on
+  each `<li>` to adjust their width.
+- The parent uses `text-center`; adjust it if you also want to move the heading.
+  Use responsive prefixes such as `sm:` for different screen sizes and check
+  that buttons wrap comfortably on mobile.
+
+The focus-area links go to `/culture`, `/education` and `/networking`. Change
+their destinations in `focusAreaLinks` in `hero.tsx`. Their labels are in
+`hero.focusAreas` in the translations file. The alternative primary and
+secondary links in this component are commented out.
+
+## Create a page and link to it
+
+1. Create a `page.tsx` inside a new folder under `src/app/`. The folder name
+   becomes the URL. For example, `src/app/community/page.tsx` creates
+   `/community`:
+
+   ```tsx
+   import { Footer } from "@/components/layout/footer";
+   import { Header } from "@/components/layout/header";
+
+   export default function CommunityPage() {
+     return (
+       <>
+         <Header />
+         <main>
+           <h1>Community</h1>
+         </main>
+         <Footer />
+       </>
+     );
+   }
+   ```
+
+   The root layout provides the locale provider, but the header and footer are
+   currently rendered by each page, not by the root layout. Add translations
+   for new visible content; components using `useLocale` need `"use client"`.
+2. Use `Link` for navigation, styled like a button. For example:
+
+   ```tsx
+   <Link href="/community" className="inline-flex min-h-12 items-center justify-center px-6 py-3">
+     Community
+   </Link>
+   ```
+
+   Import `Link` from `next/link` and translate the label. Give each item an
+   explicit, stable destination rather than using translated text as a URL.
+   Use a `<button>` for actions and `Link` for navigation.
+3. To change a header/footer destination, edit its `href` in
+   `src/data/site-content.ts`. For home page sections, use paths such as
+   `/#membership` rather than `#membership` so links also work from new pages.
+   The header's separate sponsorship links in `header.tsx` need the same change.
+   A section link works only when its matching `id` is rendered; About, Events
+   and Networking are currently commented out on the home page.
+
+Visit the new URL and test each link, including the mobile menu and language
+switcher. Keep focus styles and accessible text when restyling links.

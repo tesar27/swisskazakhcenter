@@ -5,11 +5,17 @@ import {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useSyncExternalStore,
   type ReactNode,
 } from "react";
+import { usePathname } from "next/navigation";
 
 import { translations, type Locale } from "@/i18n/translations";
+import {
+  clearAllFormConsents,
+  resetFormConsentsOnNavigation,
+} from "@/lib/form-consent";
 
 type LocaleContextValue = {
   locale: Locale;
@@ -51,6 +57,8 @@ function saveLocale(locale: Locale) {
 }
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
+  const pathname = usePathname();
+  const previousPathname = useRef(pathname);
   const locale = useSyncExternalStore(
     subscribeToLocale,
     getLocaleSnapshot,
@@ -60,6 +68,18 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     document.documentElement.lang = locale;
   }, [locale]);
+
+  useEffect(() => {
+    if (previousPathname.current !== pathname) {
+      resetFormConsentsOnNavigation(previousPathname.current, pathname);
+      previousPathname.current = pathname;
+    }
+  }, [pathname]);
+
+  useEffect(() => {
+    window.addEventListener("pagehide", clearAllFormConsents);
+    return () => window.removeEventListener("pagehide", clearAllFormConsents);
+  }, []);
 
   const value = useMemo<LocaleContextValue>(
     () => ({

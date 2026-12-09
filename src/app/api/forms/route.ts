@@ -123,6 +123,18 @@ function badRequest(message: string, status = 400) {
   return Response.json({ error: message }, { status });
 }
 
+function getErrorCode(error: unknown) {
+  if (
+    typeof error === "object" &&
+    error !== null &&
+    "code" in error &&
+    typeof error.code === "string"
+  ) {
+    return error.code;
+  }
+  return "UNKNOWN";
+}
+
 export async function POST(request: Request) {
   const origin = request.headers.get("origin");
   if (!origin) {
@@ -227,10 +239,10 @@ export async function POST(request: Request) {
       );
     }
 
-    console.error(
-      "Form email delivery failed.",
-      error instanceof Error ? error.name : "UnknownError",
-    );
+    console.error("Form email delivery failed.", {
+      name: error instanceof Error ? error.name : "UnknownError",
+      code: getErrorCode(error),
+    });
     return Response.json(
       { error: "Your form could not be sent. Please try again later." },
       { status: 502 },

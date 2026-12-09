@@ -15,38 +15,14 @@ import {
   membershipCategoryLabel,
   membershipRules,
   membershipWorkflowCopy,
-  type MembershipCategory,
 } from "@/data/membership-workflow";
 import { useLocale } from "@/hooks/use-locale";
-
-const consentKey = (category: MembershipCategory) =>
-  `skcc-membership-rules-${category}`;
-
-const consentListeners: Record<MembershipCategory, Set<() => void>> = {
-  individual: new Set(),
-  company: new Set(),
-};
-
-function readMembershipConsent(category: MembershipCategory) {
-  return sessionStorage.getItem(consentKey(category)) === "accepted";
-}
-
-function subscribeToMembershipConsent(
-  category: MembershipCategory,
-  listener: () => void,
-) {
-  consentListeners[category].add(listener);
-  return () => consentListeners[category].delete(listener);
-}
-
-function saveMembershipConsent(category: MembershipCategory, accepted: boolean) {
-  if (accepted) {
-    sessionStorage.setItem(consentKey(category), "accepted");
-  } else {
-    sessionStorage.removeItem(consentKey(category));
-  }
-  consentListeners[category].forEach((listener) => listener());
-}
+import {
+  readMembershipConsent,
+  saveMembershipConsent,
+  subscribeToMembershipConsent,
+  type MembershipCategory,
+} from "@/lib/form-consent";
 
 const inputClasses =
   "mt-2 min-h-12 w-full border border-[#d9d4cd] bg-white px-4 py-3 text-sm text-[#19212c] outline-none transition placeholder:text-[#8a929a] focus:border-[#1b3653] focus:ring-2 focus:ring-[#1b3653]/15";

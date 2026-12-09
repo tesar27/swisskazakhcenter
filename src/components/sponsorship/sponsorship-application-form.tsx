@@ -1,11 +1,16 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useState, useSyncExternalStore, type FormEvent } from "react";
 
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { sponsorshipWorkflowCopy } from "@/data/sponsorship-workflow";
 import { useLocale } from "@/hooks/use-locale";
+import {
+  readSponsorshipConsent,
+  saveSponsorshipConsent,
+  subscribeToSponsorshipConsent,
+} from "@/lib/form-consent";
 
 const inputClasses =
   "mt-2 min-h-12 w-full border border-[#d9d4cd] bg-white px-4 py-3 text-sm text-[#19212c] outline-none transition placeholder:text-[#8a929a] focus:border-[#1b3653] focus:ring-2 focus:ring-[#1b3653]/15";
@@ -13,7 +18,11 @@ const inputClasses =
 export function SponsorshipApplicationForm() {
   const { locale } = useLocale();
   const copy = sponsorshipWorkflowCopy[locale];
-  const [dataConsent, setDataConsent] = useState(false);
+  const dataConsent = useSyncExternalStore(
+    subscribeToSponsorshipConsent,
+    readSponsorshipConsent,
+    () => false,
+  );
   const [status, setStatus] = useState<"idle" | "pending" | "error" | "success">(
     "idle",
   );
@@ -125,7 +134,9 @@ export function SponsorshipApplicationForm() {
                 <input
                   type="checkbox"
                   checked={dataConsent}
-                  onChange={(event) => setDataConsent(event.currentTarget.checked)}
+                  onChange={(event) =>
+                    saveSponsorshipConsent(event.currentTarget.checked)
+                  }
                   required
                   className="mt-1 h-4 w-4 shrink-0 accent-[#1b3653]"
                 />

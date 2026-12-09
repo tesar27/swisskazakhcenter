@@ -159,7 +159,9 @@ open `/membership/rules?category=individual` or
 continuing to `/membership/apply` for the matching category. Terms, field
 definitions and localized form labels are in `src/data/membership-workflow.ts`.
 The application form uses browser validation and requires personal-data
-consent. Submission is handled by the Node.js Route Handler at
+consent. Temporary rules and data-consent selections are cleared when the
+visitor leaves the related application flow. Submission is handled by the
+Node.js Route Handler at
 `src/app/api/forms/route.ts`, which validates the fields before sending the
 application through Nodemailer.
 The project has Next.js Cache Components enabled, so the handler uses the

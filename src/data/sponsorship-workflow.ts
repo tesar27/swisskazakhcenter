@@ -9,6 +9,11 @@ type SponsorshipField = {
 
 type SponsorshipWorkflowCopy = {
   becomeSponsor: string;
+  overviewTitle: string;
+  overviewLead: string;
+  processTitle: string;
+  overviewSteps: { title: string; description: string }[];
+  overviewNote: string;
   title: string;
   intro: string;
   formTitle: string;
@@ -27,6 +32,29 @@ const sponsorshipSuccess =
 export const sponsorshipWorkflowCopy: Record<Locale, SponsorshipWorkflowCopy> = {
   en: {
     becomeSponsor: "BECOME A SPONSOR",
+    overviewTitle: "Support stronger connections between Switzerland and Kazakhstan",
+    overviewLead:
+      "Partner with the Swiss-Kazakh Center to support cultural, educational and business initiatives that bring our communities together. Tell us how you would like to contribute; our team will follow up to explore a suitable form of cooperation.",
+    processTitle: "How sponsorship works",
+    overviewSteps: [
+      {
+        title: "Send an inquiry",
+        description:
+          "Share your contact details and tell us about your interest or proposal using the application form.",
+      },
+      {
+        title: "Discuss opportunities",
+        description:
+          "Our team will review your message and contact you to discuss potential support for the Center's activities and events.",
+      },
+      {
+        title: "Agree on the details",
+        description:
+          "We will coordinate sponsorship terms and amount directly, then share payment instructions and confirm receipt.",
+      },
+    ],
+    overviewNote:
+      "There is no online payment or automatic sponsorship agreement on this website. All arrangements are handled directly by the Center.",
     title: "Sponsorship Application",
     intro:
       "Tell us how you would like to support the Swiss-Kazakh Center and its activities.",
@@ -52,6 +80,29 @@ export const sponsorshipWorkflowCopy: Record<Locale, SponsorshipWorkflowCopy> = 
   },
   kk: {
     becomeSponsor: "ДЕМЕУШІ БОЛУ",
+    overviewTitle: "Швейцария мен Қазақстан арасындағы байланысты нығайтуға қолдау көрсетіңіз",
+    overviewLead:
+      "Қауымдастықтарымызды жақындастыратын мәдени, білім беру және іскерлік бастамаларды қолдау үшін Swiss-Kazakh Center орталығымен серіктес болыңыз. Қалай үлес қосқыңыз келетінін айтып, ынтымақтастықтың қолайлы жолын талқылау үшін біздің топтан жауап алыңыз.",
+    processTitle: "Демеушілік қалай жүзеге асады",
+    overviewSteps: [
+      {
+        title: "Сұрау жіберіңіз",
+        description:
+          "Байланыс деректеріңізді көрсетіп, өтінім формасында қызығушылығыңыз немесе ұсынысыңыз туралы жазыңыз.",
+      },
+      {
+        title: "Мүмкіндіктерді талқылаңыз",
+        description:
+          "Біздің топ хабарыңызды қарап, Орталықтың қызметі мен іс-шараларына қолдау көрсету мүмкіндіктерін талқылау үшін сізбен байланысады.",
+      },
+      {
+        title: "Шарттарды келісіңіз",
+        description:
+          "Демеушілік шарттары мен сомасын тікелей келісіп, төлем нұсқауларын жібереміз және төлемді алғанымызды растаймыз.",
+      },
+    ],
+    overviewNote:
+      "Бұл сайтта онлайн төлем жасау немесе демеушілік шартын автоматты түрде рәсімдеу мүмкіндігі жоқ. Барлық келісімдерді Орталық өкілдері тікелей жүргізеді.",
     title: "Демеушілікке өтінім",
     intro:
       "Swiss-Kazakh Center орталығына және оның қызметіне қалай қолдау көрсеткіңіз келетінін жазыңыз.",
@@ -77,6 +128,29 @@ export const sponsorshipWorkflowCopy: Record<Locale, SponsorshipWorkflowCopy> = 
   },
   de: {
     becomeSponsor: "SPONSOR WERDEN",
+    overviewTitle: "Stärken Sie die Verbindungen zwischen der Schweiz und Kasachstan",
+    overviewLead:
+      "Unterstützen Sie gemeinsam mit dem Swiss-Kazakh Center kulturelle, bildungsbezogene und wirtschaftliche Initiativen, die unsere Gemeinschaften verbinden. Teilen Sie uns mit, wie Sie beitragen möchten; unser Team bespricht mit Ihnen eine passende Form der Zusammenarbeit.",
+    processTitle: "So funktioniert Sponsoring",
+    overviewSteps: [
+      {
+        title: "Anfrage senden",
+        description:
+          "Teilen Sie Ihre Kontaktdaten und Ihr Interesse oder Ihren Vorschlag über das Antragsformular mit.",
+      },
+      {
+        title: "Möglichkeiten besprechen",
+        description:
+          "Unser Team prüft Ihre Nachricht und kontaktiert Sie, um mögliche Unterstützung für Aktivitäten und Veranstaltungen des Centers zu besprechen.",
+      },
+      {
+        title: "Einzelheiten vereinbaren",
+        description:
+          "Wir stimmen Sponsoringbedingungen und Betrag direkt mit Ihnen ab, senden Zahlungsinformationen und bestätigen den Zahlungseingang.",
+      },
+    ],
+    overviewNote:
+      "Auf dieser Website gibt es keine Online-Zahlung und keinen automatischen Sponsoringvertrag. Alle Vereinbarungen werden direkt mit dem Center getroffen.",
     title: "Sponsoring-Anfrage",
     intro:
       "Teilen Sie uns mit, wie Sie das Swiss-Kazakh Center und seine Aktivitäten unterstützen möchten.",
@@ -102,6 +176,29 @@ export const sponsorshipWorkflowCopy: Record<Locale, SponsorshipWorkflowCopy> = 
   },
   ru: {
     becomeSponsor: "СТАТЬ СПОНСОРОМ",
+    overviewTitle: "Поддержите укрепление связей между Швейцарией и Казахстаном",
+    overviewLead:
+      "Станьте партнёром Swiss-Kazakh Center и поддержите культурные, образовательные и деловые инициативы, объединяющие наши сообщества. Расскажите, чем вы хотели бы помочь, — наша команда свяжется с вами и обсудит подходящий формат сотрудничества.",
+    processTitle: "Как проходит спонсорство",
+    overviewSteps: [
+      {
+        title: "Отправьте запрос",
+        description:
+          "Оставьте контактные данные и расскажите о своём интересе или предложении в форме заявки.",
+      },
+      {
+        title: "Обсудите возможности",
+        description:
+          "Наша команда рассмотрит сообщение и свяжется с вами, чтобы обсудить поддержку деятельности и мероприятий Центра.",
+      },
+      {
+        title: "Согласуйте условия",
+        description:
+          "Мы напрямую согласуем условия и сумму спонсорства, отправим инструкции по оплате и подтвердим её получение.",
+      },
+    ],
+    overviewNote:
+      "На сайте нет онлайн-оплаты или автоматического оформления спонсорства. Все договорённости представители Центра оформляют напрямую.",
     title: "Заявка на спонсорство",
     intro:
       "Расскажите, как вы хотели бы поддержать Swiss-Kazakh Center и его деятельность.",

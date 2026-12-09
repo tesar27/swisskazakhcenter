@@ -89,7 +89,7 @@ export function Header() {
             </Link>
           ))}
           <Link
-            href="/#sponsorship"
+            href="/#membership"
             className="mt-3 inline-flex min-h-11 items-center justify-center bg-[#c62838] px-5 text-sm font-semibold text-white transition hover:bg-[#a91f2d] md:hidden"
             onClick={() => setIsMenuOpen(false)}
           >
@@ -157,7 +157,7 @@ export function Header() {
           </div>
 
           <Link
-            href="/#sponsorship"
+            href="/#membership"
             className="hidden min-h-11 min-w-[160px] items-center justify-center bg-[#c62838] px-5 text-sm font-semibold text-white transition hover:bg-[#a91f2d] md:inline-flex"
           >
             {t.cta}

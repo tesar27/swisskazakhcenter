@@ -165,9 +165,11 @@ application through Nodemailer.
 The project has Next.js Cache Components enabled, so the handler uses the
 default Node.js runtime; do not add a `runtime` segment export.
 
-## Sponsorship applications and SMTP
+## Sponsorship page and applications
 
-The Sponsors section links to `/sponsorship/apply`. Its required fields,
+The Sponsorship navigation opens `/sponsorship`, which explains the manual
+follow-up process and links to `/sponsorship/apply`. The Sponsors section's
+`BECOME A SPONSOR` button also opens the application form. Its required fields,
 localized copy and submission confirmation are in
 `src/data/sponsorship-workflow.ts`; the API sends inquiries with the subject
 `Sponsorship Inquiry`.

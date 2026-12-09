@@ -2,7 +2,7 @@ export const navigation = [
   { key: "about", label: "About", href: "/about" },
   { key: "membership", label: "Membership", href: "/#membership" },
   { key: "sponsorship", label: "Sponsorship", href: "/sponsorship" },
-  { key: "events", label: "Events", href: "/#events" },
+  { key: "events", label: "Events", href: "/events" },
 ] as const;
 
 export const stats = [

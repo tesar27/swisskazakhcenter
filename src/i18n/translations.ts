@@ -130,6 +130,8 @@ export const translations = {
       title: "Opportunities to meet, exchange, and grow",
       description:
         "Our program is designed for meaningful encounters—business introductions, cultural exchanges, and conversations that lead to real partnerships.",
+      comingSoon:
+        "Our event calendar is coming soon. Please check back for details on upcoming gatherings.",
       items: [
         {
           date: "12 Feb 2027",
@@ -303,6 +305,8 @@ export const translations = {
       title: "Кездесу, алмасу және өсу мүмкіндіктері",
       description:
         "Біздің бағдарламамыз мағыналы кездесулерге, бизнес таныстыруларға, мәдени алмасуларға және нақты серіктестікке әкелетін әңгімелерге бағытталған.",
+      comingSoon:
+        "Іс-шаралар күнтізбесі жақында жарияланады. Алдағы кездесулер туралы ақпаратты осы жерден көре аласыз.",
       items: [
         {
           date: "12 Feb 2027",
@@ -476,6 +480,8 @@ export const translations = {
       title: "Gelegenheiten zum Kennenlernen, Austausch und Wachstum",
       description:
         "Unser Programm ist auf bedeutungsvolle Begegnungen ausgerichtet – Geschäftsvorstellungen, kulturelle Austausche und Gespräche, die zu echten Partnerschaften führen.",
+      comingSoon:
+        "Unser Veranstaltungskalender folgt in Kürze. Informationen zu kommenden Treffen finden Sie bald hier.",
       items: [
         {
           date: "12 Feb 2027",
@@ -649,6 +655,8 @@ export const translations = {
       title: "Возможности для встреч, обмена и роста",
       description:
         "Наша программа создана для значимых встреч — деловых знакомств, культурного обмена и разговоров, которые приводят к настоящим партнёрствам.",
+      comingSoon:
+        "Календарь мероприятий скоро появится. Здесь будут опубликованы сведения о предстоящих встречах.",
       items: [
         {
           date: "12 Feb 2027",

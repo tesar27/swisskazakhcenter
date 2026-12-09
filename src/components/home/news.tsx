@@ -58,7 +58,7 @@ export function News() {
                   {event.heading}
                 </h2>
                 <Link
-                  href="#events"
+                  href="/events"
                   className="text-sm font-semibold text-[#c62838] transition hover:text-[#a91f2d]"
                 >
                   {t.news.eventsLink} <span aria-hidden="true">›</span>

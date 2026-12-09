@@ -1,10 +1,16 @@
 "use client";
 
 import Image from "next/image";
-// import Link from "next/link";
+import Link from "next/link";
 
 import { News } from "@/components/home/news";
 import { useLocale } from "@/hooks/use-locale";
+
+const focusAreaLinks = [
+  { href: "/culture", labelIndex: 0 },
+  { href: "/education", labelIndex: 1 },
+  { href: "/networking", labelIndex: 2 },
+] as const;
 
 export function Hero() {
   const { t } = useLocale();
@@ -36,14 +42,14 @@ export function Hero() {
             </h1>
 
             <ul className="mt-9 flex flex-wrap justify-center gap-8">
-              {t.hero.focusAreas.map((area) => (
-                <li key={area} className="w-40 sm:w-44">
-                  <button
-                    type="button"
+              {focusAreaLinks.map(({ href, labelIndex }) => (
+                <li key={href} className="w-40 sm:w-44">
+                  <Link
+                    href={href}
                     className="inline-flex min-h-12 w-full items-center justify-center border-2 border-white/80 bg-white/15 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:border-white hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
                   >
-                    {area}
-                  </button>
+                    {t.hero.focusAreas[labelIndex]}
+                  </Link>
                 </li>
               ))}
             </ul>

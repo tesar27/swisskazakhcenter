@@ -194,7 +194,7 @@ export const translations = {
       explore: "Explore",
       companyName: "Swiss Kazakh Cultural Center",
       address: "Schaffhausen, Switzerland",
-      email: "hello@swisskazakhcenter.ch",
+      email: "info@swisskazakhcenter.ch",
       phone: "+41 52 000 00 00",
     },
     stats: [
@@ -381,7 +381,7 @@ export const translations = {
       explore: "Шолу",
       companyName: "Швейцария-Қазақстан мәдени орталығы",
       address: "Шаффхаузен, Швейцария",
-      email: "hello@swisskazakhcenter.ch",
+      email: "info@swisskazakhcenter.ch",
       phone: "+41 52 000 00 00",
     },
     stats: [
@@ -568,7 +568,7 @@ export const translations = {
       explore: "Entdecken",
       companyName: "Schweizerisch-Kasachisches Kulturzentrum",
       address: "Schaffhausen, Schweiz",
-      email: "hello@swisskazakhcenter.ch",
+      email: "info@swisskazakhcenter.ch",
       phone: "+41 52 000 00 00",
     },
     stats: [
@@ -755,7 +755,7 @@ export const translations = {
       explore: "Обзор",
       companyName: "Швейцарско-Казахстанский культурный центр",
       address: "Шаффхаузен, Швейцария",
-      email: "hello@swisskazakhcenter.ch",
+      email: "info@swisskazakhcenter.ch",
       phone: "+41 52 000 00 00",
     },
     stats: [

@@ -85,7 +85,7 @@ export const events = [
 ];
 
 export const contactDetails = {
-  email: "hello@swisskazakhcenter.ch",
+  email: "info@swisskazakhcenter.ch",
   phone: "+41 52 000 00 00",
   address: "Schaffhausen, Switzerland",
 };

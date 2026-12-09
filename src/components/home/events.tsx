@@ -37,7 +37,7 @@ export function Events() {
                 </p>
               </div>
               <a
-                href={`mailto:hello@swisskazakhcenter.ch?subject=${encodeURIComponent(event.title)}`}
+                href={`mailto:info@swisskazakhcenter.ch?subject=${encodeURIComponent(event.title)}`}
                 className="inline-flex items-center gap-2 text-sm font-semibold text-[#1b3653] transition hover:text-[#c62838] sm:col-start-2 lg:col-start-3 lg:items-start lg:pt-1"
               >
                 Get in touch <span aria-hidden="true">↗</span>

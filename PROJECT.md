@@ -25,6 +25,9 @@ and build, then check the site on mobile and desktop.
 - `material/`: source copy for the About, Culture, Education and Business pages.
 - `src/app/about/page.tsx` and `src/data/about-page.ts`: About page layout,
   translations and board-member order. Board images are in `public/BM*.png`.
+- `src/components/home/membership.tsx`: Membership category cards and links.
+- `src/data/membership-workflow.ts` and `src/components/membership/`:
+  category-specific terms, consent and application form behavior.
 - `src/data/focus-areas.ts`: translated editorial text and image paths for the
   Culture, Education and Networking pages.
 - `src/data/site-content.ts`: header and footer navigation destinations.
@@ -147,6 +150,35 @@ secondary links in this component are commented out.
 
 Visit the new URL and test each link, including the mobile menu and language
 switcher. Keep focus styles and accessible text when restyling links.
+
+## Membership applications
+
+The Membership section offers Individual and Company categories. Their buttons
+open `/membership/rules?category=individual` or
+`/membership/rules?category=company`; each rules page requires consent before
+continuing to `/membership/apply` for the matching category. Terms, field
+definitions and localized form labels are in `src/data/membership-workflow.ts`.
+The application form uses browser validation and requires personal-data
+consent. Submission is handled by the Node.js Route Handler at
+`src/app/api/forms/route.ts`, which validates the fields before sending the
+application through Nodemailer.
+The project has Next.js Cache Components enabled, so the handler uses the
+default Node.js runtime; do not add a `runtime` segment export.
+
+## Sponsorship applications and SMTP
+
+The Sponsors section links to `/sponsorship/apply`. Its required fields,
+localized copy and submission confirmation are in
+`src/data/sponsorship-workflow.ts`; the API sends inquiries with the subject
+`Sponsorship Inquiry`.
+
+Configure `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER` and `SMTP_PASS` as server-only
+environment variables. `SMTP_TO` optionally overrides the recipient address
+(defaults to `info@swisskazakhcenter.ch`). Copy `.env.example` to `.env.local`
+for local development and replace its placeholder credentials. Never commit
+real credentials or expose them through `NEXT_PUBLIC_` variables. On Vercel,
+add these variables in the project’s **Settings → Environment Variables** and
+redeploy after saving them.
 
 ## Change focus-area image sizes
 

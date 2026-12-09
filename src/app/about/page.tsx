@@ -40,7 +40,10 @@ export default function AboutPage() {
             </h2>
             <div className="mt-7 grid gap-x-10 sm:grid-cols-2">
               {[content.mission, content.vision].map((item) => (
-                <section key={item.title} className="border-t border-[#e7e2dc] py-5 sm:py-6">
+                <section
+                  key={item.title}
+                  className="border-t border-[#e7e2dc] py-5 sm:py-6"
+                >
                   <h3 className="text-lg font-semibold leading-snug text-[#1b3653] sm:text-xl">
                     {item.title}
                   </h3>
@@ -57,8 +60,13 @@ export default function AboutPage() {
             </h3>
             <ul className="mt-5 grid gap-x-10 sm:grid-cols-2">
               {content.values.map((value) => (
-                <li key={value.title} className="border-t border-[#e7e2dc] py-5">
-                  <h4 className="text-lg font-semibold text-[#1b3653]">{value.title}</h4>
+                <li
+                  key={value.title}
+                  className="border-t border-[#e7e2dc] py-5"
+                >
+                  <h4 className="text-lg font-semibold text-[#1b3653]">
+                    {value.title}
+                  </h4>
                   <p className="mt-2 text-sm leading-7 text-[#5f6872] sm:text-base">
                     {value.description}
                   </p>
@@ -105,11 +113,19 @@ export default function AboutPage() {
                         />
                       </div>
                       <p className="absolute inset-x-0 top-[63%] text-center text-[14cqw] font-bold leading-[1.15] text-black">
-                        Marc G.<br />Gianotti
+                        Marc G.
+                        <br />
+                        Gianotti
                       </p>
-                      <p className="absolute inset-x-0 top-[86%] text-center text-[8cqw] font-semibold tracking-tight text-[#7b8388]">
-                        cti vascular
-                      </p>
+                      <div className="absolute left-[6.35%] top-[80.4%] h-[15.6%] w-[87.3%]">
+                        <Image
+                          src={member.logo}
+                          alt={`${member.organization} logo`}
+                          fill
+                          sizes="(min-width: 1024px) 170px, (min-width: 640px) 27vw, 40vw"
+                          className="object-contain"
+                        />
+                      </div>
                     </>
                   )}
                   {"image" in member && "portrait" in member && (
@@ -127,6 +143,36 @@ export default function AboutPage() {
               </li>
             ))}
           </ul>
+
+          <section className="mx-auto mt-14 max-w-5xl border-t border-[#e7e2dc] pt-10 sm:mt-20 sm:pt-14">
+            <h2 className="border-l-2 border-[#c62838] pl-4 text-2xl font-semibold tracking-tight text-[#1b3653] sm:text-3xl">
+              {content.team.title}
+            </h2>
+            <h3 className="mt-7 text-lg font-semibold text-[#1b3653] sm:text-xl">
+              {content.team.subtitle}
+            </h3>
+            <p className="mt-4 text-base leading-8 text-[#3d4855] sm:text-lg sm:leading-9">
+              {content.team.introduction}
+            </p>
+            <ul className="mt-7 grid gap-x-10 sm:grid-cols-2">
+              {content.team.members.map((member) => (
+                <li
+                  key={member.name}
+                  className="border-t border-[#e7e2dc] py-5 sm:py-6"
+                >
+                  <h4 className="text-lg font-semibold text-[#1b3653] sm:text-xl">
+                    {member.name}
+                  </h4>
+                  <p className="mt-1 text-sm font-semibold text-[#c62838]">
+                    {member.role}
+                  </p>
+                  <p className="mt-3 text-sm leading-7 text-[#5f6872] sm:text-base sm:leading-8">
+                    {member.description}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </section>
         </article>
       </main>
       <Footer />

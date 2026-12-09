@@ -23,3 +23,13 @@ Leadership & Governance
 The Swiss-Kazakh Center is guided by its Board Members, who contribute their expertise, experience and strategic vision to the development of the Center.
 Their leadership supports our mission to strengthen cooperation between Kazakhstan and Switzerland and advance our long-term objectives.
 Board members' photographs
+
+OUR TEAM
+The People Behind the Center
+Our team is dedicated to developing the Swiss-Kazakh Center, building partnerships and bringing cultural, educational and business initiatives to life.
+Dana Italmasova
+Director
+Responsible for the overall direction and development of the Swiss-Kazakh Center, fostering strategic relationships and supporting cooperation between Kazakhstan and Switzerland.
+Aigerim Abdrakhmanova
+Project Coordinator
+Coordinates the development and implementation of the Center's initiatives, supports organizational processes and facilitates communication with partners.

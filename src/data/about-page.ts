@@ -13,6 +13,12 @@ type AboutPageContent = {
   boardTitle: string;
   boardSubtitle: string;
   boardParagraphs: string[];
+  team: {
+    title: string;
+    subtitle: string;
+    introduction: string;
+    members: { name: string; role: string; description: string }[];
+  };
 };
 
 export const aboutPageContent: Record<Locale, AboutPageContent> = {
@@ -54,6 +60,26 @@ export const aboutPageContent: Record<Locale, AboutPageContent> = {
       "The Swiss-Kazakh Center is guided by its Board Members, who contribute their expertise, experience and strategic vision to the development of the Center.",
       "Their leadership supports our mission to strengthen cooperation between Kazakhstan and Switzerland and advance our long-term objectives.",
     ],
+    team: {
+      title: "Our Team",
+      subtitle: "The People Behind the Center",
+      introduction:
+        "Our team is dedicated to developing the Swiss-Kazakh Center, building partnerships and bringing cultural, educational and business initiatives to life.",
+      members: [
+        {
+          name: "Dana Italmasova",
+          role: "Director",
+          description:
+            "Responsible for the overall direction and development of the Swiss-Kazakh Center, fostering strategic relationships and supporting cooperation between Kazakhstan and Switzerland.",
+        },
+        {
+          name: "Aigerim Abdrakhmanova",
+          role: "Project Coordinator",
+          description:
+            "Coordinates the development and implementation of the Center's initiatives, supports organizational processes and facilitates communication with partners.",
+        },
+      ],
+    },
   },
   kk: {
     eyebrow: "Швейцария · Қазақстан",
@@ -93,6 +119,26 @@ export const aboutPageContent: Record<Locale, AboutPageContent> = {
       "Швейцария-Қазақстан орталығына оның дамуына тәжірибесін, біліктілігін және стратегиялық көзқарасын қосатын басқарма мүшелері жетекшілік етеді.",
       "Олардың басшылығы Қазақстан мен Швейцария арасындағы ынтымақтастықты нығайту және ұзақ мерзімді мақсаттарымызға жету миссиямызды қолдайды.",
     ],
+    team: {
+      title: "Біздің команда",
+      subtitle: "Орталықтың артындағы адамдар",
+      introduction:
+        "Біздің команда Швейцария-Қазақстан орталығын дамытуға, серіктестіктер орнатуға және мәдени, білім беру мен іскерлік бастамаларды жүзеге асыруға атсалысады.",
+      members: [
+        {
+          name: "Dana Italmasova",
+          role: "Директор",
+          description:
+            "Швейцария-Қазақстан орталығының жалпы бағыты мен дамуына жауап береді, стратегиялық байланыстарды нығайтып, Қазақстан мен Швейцария арасындағы ынтымақтастықты қолдайды.",
+        },
+        {
+          name: "Aigerim Abdrakhmanova",
+          role: "Жоба үйлестірушісі",
+          description:
+            "Орталық бастамаларын әзірлеу мен жүзеге асыруды үйлестіреді, ұйымдастыру үдерістеріне қолдау көрсетеді және серіктестермен байланысты қамтамасыз етеді.",
+        },
+      ],
+    },
   },
   de: {
     eyebrow: "Schweiz · Kasachstan",
@@ -132,6 +178,26 @@ export const aboutPageContent: Record<Locale, AboutPageContent> = {
       "Das Swiss-Kazakh Center wird von seinen Vorstandsmitgliedern geleitet, die ihre Fachkenntnisse, Erfahrung und strategische Vision in die Entwicklung des Centers einbringen.",
       "Ihre Leitung unterstützt unsere Mission, die Zusammenarbeit zwischen Kasachstan und der Schweiz zu stärken und unsere langfristigen Ziele voranzubringen.",
     ],
+    team: {
+      title: "Unser Team",
+      subtitle: "Die Menschen hinter dem Center",
+      introduction:
+        "Unser Team setzt sich für die Weiterentwicklung des Swiss-Kazakh Centers, den Aufbau von Partnerschaften und die Umsetzung kultureller, bildungsbezogener und wirtschaftlicher Initiativen ein.",
+      members: [
+        {
+          name: "Dana Italmasova",
+          role: "Direktorin",
+          description:
+            "Verantwortet die allgemeine Ausrichtung und Entwicklung des Swiss-Kazakh Centers, pflegt strategische Beziehungen und unterstützt die Zusammenarbeit zwischen Kasachstan und der Schweiz.",
+        },
+        {
+          name: "Aigerim Abdrakhmanova",
+          role: "Projektkoordinatorin",
+          description:
+            "Koordiniert die Entwicklung und Umsetzung der Initiativen des Centers, unterstützt organisatorische Abläufe und erleichtert die Kommunikation mit Partnern.",
+        },
+      ],
+    },
   },
   ru: {
     eyebrow: "Швейцария · Казахстан",
@@ -171,6 +237,26 @@ export const aboutPageContent: Record<Locale, AboutPageContent> = {
       "Швейцарско-казахстанским центром руководят члены правления, которые вносят в развитие центра свои знания, опыт и стратегическое видение.",
       "Их руководство поддерживает нашу миссию по укреплению сотрудничества между Казахстаном и Швейцарией и достижению долгосрочных целей.",
     ],
+    team: {
+      title: "Наша команда",
+      subtitle: "Люди, стоящие за Центром",
+      introduction:
+        "Наша команда развивает Швейцарско-казахстанский центр, выстраивает партнёрские отношения и воплощает в жизнь культурные, образовательные и деловые инициативы.",
+      members: [
+        {
+          name: "Dana Italmasova",
+          role: "Директор",
+          description:
+            "Отвечает за общее направление и развитие Швейцарско-казахстанского центра, укрепляет стратегические связи и поддерживает сотрудничество между Казахстаном и Швейцарией.",
+        },
+        {
+          name: "Aigerim Abdrakhmanova",
+          role: "Координатор проектов",
+          description:
+            "Координирует разработку и реализацию инициатив Центра, поддерживает организационные процессы и содействует общению с партнёрами.",
+        },
+      ],
+    },
   },
 };
 
@@ -178,7 +264,7 @@ export const boardMembers = [
   { name: "Mustafa Sahin", organization: "Eurasia Group", image: "/BMHerrSahin.png", portrait: "/BMHerrSahinFoto.png" },
   { name: "Dalibor Petranovic", organization: "Eurasia Group", image: "/BMDalibor.png" },
   { name: "Thomas Meister", organization: "Walder Wyss", image: "/BMMeister.png" },
-  { name: "Marc G. Gianotti", organization: "cti vascular", portrait: "/BMGianotti.png" },
+  { name: "Marc G. Gianotti", organization: "cti vascular", portrait: "/Gianotti.png", logo: "/cti_vascular_logo.avif" },
   { name: "Dr. Graziano Pedroja", organization: "Juris", image: "/BMPedroja.png" },
   { name: "Martin Busenhart", organization: "Walder Wyss", image: "/BMBusenhart.png" },
 ] as const;

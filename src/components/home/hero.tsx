@@ -28,7 +28,7 @@ export function Hero() {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(13,25,42,0.42)_0%,rgba(13,25,42,0.20)_48%,rgba(13,25,42,0.08)_100%),linear-gradient(0deg,rgba(13,25,42,0.35),transparent_35%)]"
+          className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(13,25,42,0.12)_0%,rgba(13,25,42,0.20)_48%,rgba(13,25,42,0.08)_100%),linear-gradient(0deg,rgba(13,25,42,0.35),transparent_35%)]"
         />
 
         <div className="mx-auto w-full max-w-7xl px-5 py-24 sm:px-8 lg:px-12">
